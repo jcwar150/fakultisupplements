@@ -1,0 +1,478 @@
+[
+   {
+    "id": 1,
+    "nombre": "Melatonina",
+    "categoria": "Relax",
+    "objetivo": "relax",
+    "descripcion": "Gomitas con melatonina diseñadas para apoyar un descanso profundo y ayudar a conciliar el sueño de manera natural.",
+    "precio": 13.25,
+
+    "imagenPrincipal": "img/Modelado melatonina frasco 48.png",
+     "imagenHover": "img/beneficios/melatonina beneficios.jpeg",
+
+    "imagenes": [
+        "img/Modelado melatonina frasco 48.png",
+        "img/tabla_nutricion/melatonina.png",
+        "img/beneficios/melatonina beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Melatonina y Vitamina E",
+
+    "beneficios": [
+        "Ayuda a conciliar el sueño más rápido.",
+        "Favorece un descanso profundo y reparador.",
+        "Regula el ciclo natural de sueño.",
+        "Aporta antioxidantes que protegen contra el daño celular.",
+        "Apoya el bienestar y la recuperación del organismo durante la noche."
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Melatonina",
+            "cantidad": "88.08 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "48 gomitas"
+        }
+    ],
+
+    "usoSugerido": "Consumir una gomita diaria antes de dormir",
+
+    "detalles": {
+        "presentacion": "Frasco",
+        "contenido": "48 gomitas",
+        "categoria": "Relax"
+    }
+   },
+   {
+    "id": 2,
+    "nombre": "100 % Beef Protein",
+    "categoria": "Performance",
+    "objetivo": "performance",
+    "descripcion": "Proteína hidrolizada de carne de alta calidad diseñada para apoyar masa muscular y recuperación sin lactosa ni carbohidratos",
+    "precio": 102.67,
+
+    "imagenPrincipal": "img/BEEF_PROTEIN_POTE_2022.png",
+    "imagenHover": "img/beneficios/beef beneficios.jpeg",
+
+    "imagenes": [
+        "img/BEEF_PROTEIN_POTE_2022.png",
+        "img/tabla_nutricion/beef.png",
+        "img/beneficios/beef beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Aislado de proteína de carne",
+
+    "beneficios": [
+        "Aislado de proteína de vacuno hidrolizada.",
+        "Acelera la recuperación después del entrenamiento y favorece la síntesis protéica y favorece la síntesis protéica.",
+        "Apoya el aumento de masa muscular",
+        "Aporta proteínas de alta calidad para contribuir a alcanzar los requerimientos y favorecer un estado nutricional óptimo.",
+        "Provee aminoácidos ramificados sin lactosa, sin carbohidratos.",
+        "0% Azúcar, grasa, colesterol."
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "100 % Beef Protein",
+            "cantidad": "1362 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "45 porciones"
+        }
+    ],
+
+    "usoSugerido": "Mezclar 2 scoops en 200 ml de agua, al levantarse, durante o despues del ejercicio.",
+
+    "detalles": {
+        "presentacion": "Frasco",
+        "contenido": "45 porciones",
+        "categoria": "Performance"
+    }
+ },
+ {
+    "id": 3,
+    "nombre": "Beauty Bears",
+    "categoria": "Beauty Anti-Age",
+    "objetivo": "beauty",
+    "descripcion": "Gomitas con biotina y vitamina E que apoyan el cuidado de la piel, cabello y uñas desde el interior.",
+    "precio": 13.25,
+
+    "imagenPrincipal": "img/GOMAS BIOTINA.png",
+    "imagenHover": "img/beneficios/biotina beneficios.jpeg",
+
+    "imagenes": [
+        "img/GOMAS BIOTINA.png",
+        "img/tabla_nutricion/biotina.png",
+        "img/beneficios/biotina beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Biotina y VItamina E",
+
+    "beneficios": [
+        "Mejora la salud de la piel.",
+        "Fortalece el cabello, reduciendo la rotura y previniendo la caída.",
+        "Contribuye al buen funcionamiento del sistema nervioso.",
+        "Protege las células del daño oxidativo.",
+        "Estimula el crecimiento de tejidos como la piel y las uñas, promoviendo una apariencia saludable.",
+        "Favorece la salud cardiovascular y cerebrovascular."
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Beauty Bears",
+            "cantidad": "80 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "48 gomitas"
+        }
+    ],
+
+    "usoSugerido": "Consumir dos (2) gomitas diarias. Se recomienda no más de seis (6) gomitas diarias. GRUPO POBLACIONAL: Mayores de 4 años.",
+
+    "detalles": {
+        "presentacion": "Frasco",
+        "contenido": "48 gomitas",
+        "categoria": "Beauty Anti-Age"
+    }
+ },
+
+ {
+    "id": 4,
+    "nombre": "Electrolytes Coconut Water",
+    "categoria": "Performance",
+    "objetivo": "performance",
+    "descripcion": "Bebida que combina el auténtico sabor tropical del coco con una cuidadosa selección de minerales esenciales.",
+    "precio": 17.92,
+
+    "imagenPrincipal": "img/Caja x 12 sachets.png",
+    "imagenHover": "img/beneficios/coconut beneficios.jpeg",
+
+    "imagenes": [
+        "img/Caja x 12 sachets.png",
+        "img/tabla_nutricion/coconut.png",
+        "img/beneficios/coconut beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Agua de coco microencapsulada, minerales esenciales y un delicioso sabor a coco.",
+
+    "beneficios": [
+        "Contribuye a mantener una adecuada hidratación",
+        "El magnesio participa en el metabolismo energético normal.",
+        "Favorece el funcionamiento normal de los músculos durante la actividad física.",
+        "Con potasio, magnesio y zinc para complementar un estilo de vida activo."
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Electrolytes Coconut Water",
+            "cantidad": "160 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "16 sachets "
+        }
+    ],
+
+    "usoSugerido": "Mezclar 1 sachet (10 g) de Electrolytes coconut water en 200 ml de agua.",
+
+    "detalles": {
+        "presentacion": "Caja",
+        "contenido": "160 g",
+        "categoria": "Performance"
+    }
+ },
+ 
+ {
+    "id": 5,
+    "nombre": "Bone Broth",
+    "categoria": "Digestive",
+    "objetivo": "digestive",
+    "descripcion": "Caldo de hueso hidrolizado de máxima absorción que nutre y protege el sistema digestivo desde adentro. Ideal para fortalecer el bienestar intestinal y apoyar una alimentación funcional.",
+    "precio": 21.99,
+
+    "imagenPrincipal": "img/Bone Broth.png",
+    "imagenHover": "img/beneficios/bone beneficios.jpeg",
+
+    "imagenes": [
+        "img/Bone Broth.png",
+        "img/tabla_nutricion/bone.png",
+        "img/beneficios/bone beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Caldo de hueso en polvo",
+
+    "beneficios": [
+        "Puro y natural solo Bone Broth, sin aditivos ni azúcar.",
+        "Apoya la salud intestinal y favorece el equilibrio de la microbiota.",
+        "Compatible con dietas Paleo & Keto.",
+        "Reduce inflamación y regenera la mucosa intestinal.",
+        "Facilita la digestión estimulando la producción de jugos gástricos.",
+        "Coadyuvante para tratar enfermedades digestivas al combatir el desequilibrio de microorganismos.",
+        "Ideal para:  Personas que buscan un suplemento de alto valor nutricional, fácil de preparar y con absorción rápida para mejorar su salud desde adentro"
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Bone Broth",
+            "cantidad": "120 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "4 porciones"
+        }
+    ],
+
+    "usoSugerido": "Disolver 30 g (2 cucharas dosificadoras aprox.) en 240 ml de agua o su bebida saludable favorita.",
+
+    "detalles": {
+        "presentacion": "Doypack",
+        "contenido": "120 g",
+        "categoria": "Relax"
+    }
+ },
+
+  {
+    "id": 6,
+    "nombre": "Relax Colágeno Hidrolizado",
+    "categoria": "Longevity",
+    "objetivo": "longevity",
+    "descripcion": "Fórmula triple acción con péptidos de colágeno, vitamina C y cáñamo que ayuda al bienestar articular y muscular.",
+    "precio": 52.36,
+
+    "imagenPrincipal": "img/RELAX y Colágeno Hidrolizado.png",
+    "imagenHover": "img/beneficios/Colageno beneficios.jpeg",
+
+    "imagenes": [
+        "img/RELAX y Colágeno Hidrolizado.png",
+        "img/tabla_nutricion/colageno.png",
+        "img/beneficios/Colageno beneficios.jpeg"
+
+    ],
+
+    "ingredientesPrincipales": "inulina de achicoria, pulpa de mora, apio, sábila, manzana, arándanos, guayusa, espinaca, alfalfa y ashwagandha",
+
+    "beneficios": [
+        "Mejora la recuperación de posibles lesiones.",
+        "Reduce los dolores articulares y la inflamación de las articulaciones.",
+        "Mantiene la densidad de nuestros huesos.",
+        "Apoya la función saludable de las articulaciones."
+        
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Relax Colágeno Hidrolizado",
+            "cantidad": "300 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "30 sachets"
+        }
+    ],
+
+    "usoSugerido": " Verter el contenido de un sachet (10g) en 200ml de agua o bebida favorita una vez al día. Mezclar bien. Este producto está dirigido a mayores de 12 años, para la prevención de enfermedades relacionadas con el sistema muscular, articular y óseo. La dosis recomendada es de 10g al día.",
+
+    "detalles": {
+        "presentacion": "Caja",
+        "contenido": "300 g",
+        "categoria": "Longevity"
+    }
+ },
+
+ {
+    "id": 7,
+    "nombre": "Greens and Superfoods",
+    "categoria": "Digestive",
+    "objetivo": "digestive",
+    "descripcion": "Mezcla funcional de superfoods y nutrientes diseñada para complementar la alimentación diaria y apoyar energía y bienestar integral.",
+    "precio": 21.99,
+
+    "imagenPrincipal": "img/Greens superfoods.png",
+    "imagenHover": "img/beneficios/greens beneficios.jpeg",
+
+    "imagenes": [
+        "img/Greens superfoods.png",
+        "img/tabla_nutricion/green.png",
+        "img/beneficios/greens beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "inulina de achicoria, pulpa de mora, apio, sábila, manzana, arándanos, guayusa, espinaca, alfalfa y ashwagandha",
+
+    "beneficios": [
+        "Favorece la salud digestiva y el equilibrio intestinal.",
+        "Contribuye a la eliminación de toxinas del organismo.",
+        "Proporciona antioxidantes que combaten radicales libres.",
+        "Aporta energía natural gracias a la guayusa.",
+        "Ayuda a mantener un sistema inmune saludable."
+        
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Greens and Superfoods",
+            "cantidad": "200 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "20 porciones"
+        }
+    ],
+
+    "usoSugerido": " Consumir inmediatamente después de su preparación para obtener los mejores resultados. Producto dirigido a personas mayores de 18 años..",
+
+    "detalles": {
+        "presentacion": "Doypack",
+        "contenido": "200 g",
+        "categoria": "Relax"
+    }
+ },
+
+  {
+    "id": 8,
+    "nombre": "Peach Up",
+    "categoria": "Beauty Anti-Age",
+    "objetivo": "beauty",
+    "descripcion": "Fórmula biotecnológica diseñada para apoyar el crecimiento, firmeza y definición femenina gracias a la combinación de aguaje, maca y creatina.",
+    "precio": 39.99,
+
+    "imagenPrincipal": "img/Peach up.png",
+    "imagenHover": "img/beneficios/peach up beneficios.jpeg",
+
+    "imagenes": [
+        "img/Peach up.png",
+        "img/tabla_nutricion/peach.png",
+        "img/beneficios/peach up beneficios.jpeg"
+        
+    ],
+
+    "ingredientesPrincipales": "Aguaje en polvo (Mauritia flexuosa L.f.), creatina monohidratada, mortiño en polvo (Vaccinium floribundum Kunth), extracto de maca(Lepidium meyenii), .",
+
+    "beneficios": [
+        "Estimula el equilibrio hormonal femenino, favoreciendo un entorno metabólico óptimo para la redistribución natural de grasa.",
+        "Actúa directamente sobre el tejido adiposo subcutáneo, promoviendo la acumulación saludable de grasa en zonas femeninas como glúteos, caderas y busto.",
+        "Mejora la elasticidad y firmeza del tejido, contribuyendo a un efecto visual de levantamiento y volumen natural.",
+        "Contibuye antioxidantes que apoyan la salud de la piel, ayudando a que el crecimiento de glúteos se vea más firme y estético.",
+        "Aporta energía y vitalidad. ",
+        "Apoya la definición natural de la figura. "
+    ],
+    "informacionNutricional": [
+        {
+            "nombre": "Peach Up",
+            "cantidad": "210 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "21 sachets"
+        }
+    ],
+
+    "usoSugerido": " Disuelva el contenido de (10 g) en 200 ml de agua o su bebida saludable preferida a temperatura ambiente.Consumir preferiblemente antes o después de la actividad física, como parte de una dieta equilibrada.",
+
+    "detalles": {
+        "presentacion": "Caja",
+        "contenido": "210 g",
+        "categoria": "Beauty Anti-Age"
+    }
+ },
+
+ {
+    "id": 9,
+    "nombre": "Vegan Protein",
+    "categoria": "Performance",
+    "objetivo": "performance",
+    "descripcion": "Proteína vegetal hidrolizada a base de arveja y quinoa diseñada para apoyar el rendimiento y la recuperación muscular.",
+    "precio": 87.17,
+
+    "imagenPrincipal": "img/VEGAN PROTEIN.png",
+    "imagenHover": "img/beneficios/vegan protein benegicios.jpeg",
+
+    "imagenes": [
+        "img/VEGAN PROTEIN.png",
+        "img/tabla_nutricion/vegan.png",
+        "img/beneficios/vegan protein benegicios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Proteína hidrolizada a base de arveja y quinoa.",
+
+    "beneficios": [
+        "Aumento de la masa y fuerza muscular.",
+        "Mejora el rendimiento deportivo.",
+        "Favorece la voluminización muscular.",
+        "Evita la degradación muscular.",
+        "Sensación de saciedad. ",
+        "Compatible con dietas veganas y vegetarianas. "
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Vegan Protein",
+            "cantidad": "1362 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "36 porciones"
+        }
+    ],
+
+    "usoSugerido": "Disolver 2 cucharadas dosificadoras (38 gramos) Fakulti® en 200ml de agua, leche descremada, jugo de frutas o tu bebida favorita al levantarse, durante o después del ejercicio.",
+
+    "detalles": {
+        "presentacion": "Frasco",
+        "contenido": "1362 g",
+        "categoria": "Performance"
+    }
+ },
+
+  {
+    "id": 10,
+    "nombre": "Whey Protein Isolate",
+    "categoria": "Performance",
+    "objetivo": "performance",
+    "descripcion": "Proteína aislada e hidrolizada de rápida absorción diseñada para apoyar recuperación muscular y rendimiento deportivo.",
+    "precio": 87.17,
+
+    "imagenPrincipal": "img/WHEY PROTEIN.png",
+
+    "imagenHover": "img/beneficios/whey beneficios.jpeg",
+
+    "imagenes": [
+        "img/WHEY PROTEIN.png",
+        "img/tabla_nutricion/whey.png",
+        "img/beneficios/whey beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Proteína hidrolizada a base de arveja y quinoa.",
+
+    "beneficios": [
+        "Disminuir el tiempo de recuperación muscular después de entrenamientos extenuantes.",
+        "Reducir los niveles de colesterol.",
+        "Disminuir los niveles de triglicéridos.",
+        "Estimular el sistema inmunológico.",
+        "Niveles más altos de glutatión (bueno para proteger las células y mantener la salud del hígado). ",
+        "Produce aumentos en la masa muscular magra y la fuerza muscular."
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Whey Protein Isolate",
+            "cantidad": "1362 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "36 porciones"
+        }
+    ],
+
+    "usoSugerido": "Mezclar 2 cucharas dosificadoras (37,8 g) Fakulti® Isolate Whey Protein en un vaso pequeño (200ml) de agua, leche descremada, jugo de frutas o tu bebida favorita al levantarse, durante o después del ejercicio.",
+
+    "detalles": {
+        "presentacion": "Frasco",
+        "contenido": "1362 g",
+        "categoria": "Performance"
+    }
+ }
+]

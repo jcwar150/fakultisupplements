@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fakulti | Producto</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/producto.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+
+</head>
+
+
+<body>
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="logo">
+
+                <img
+                    src="img/LOGOS-FAKULTI.svg"
+                    alt="Logo Fakulti"
+                >
+
+            </a>
+
+
+            <!-- MENÚ DE NAVEGACIÓN -->
+
+            <nav class="navbar" aria-label="Navegación principal">
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="catalogo.html">
+                            Catálogo
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="index.html#objetivos">
+                            Objetivos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="index.html#ciencia">
+                            Ciencia
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="fakulty_daily.html">
+                            Fakulti Daily
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- BUSCADOR -->
+
+            <div class="search-box">
+
+                <input
+                    type="search"
+                    id="buscar-producto"
+                    name="buscar"
+                    placeholder="Buscar productos..."
+                    aria-label="Buscar productos"
+                >
+
+            </div>
+
+
+            <!-- BOTÓN WHATSAPP -->
+
+            <a
+                href="https://wa.me/593998712321"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-whatsapp"
+            >
+
+                WhatsApp
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         CONTENIDO PRINCIPAL
+    ====================================== -->
+
+    <main class="producto-layout">
+
+
+        <!-- =====================================
+             GALERÍA DE IMÁGENES - IZQUIERDA
+        ====================================== -->
+
+        <section class="producto-galeria">
+
+            <!-- IMAGEN PRINCIPAL -->
+
+            <div class="producto-imagen-principal">
+
+                <img
+                    id="imagen-principal"
+                    src=""
+                    alt="Imagen del producto"
+                >
+
+            </div>
+
+
+            <!-- MINIATURAS -->
+
+            <div
+                class="producto-miniaturas"
+                id="producto-miniaturas"
+            >
+
+                <!-- Las imágenes se generan desde JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             INFORMACIÓN DEL PRODUCTO - DERECHA
+        ====================================== -->
+
+        <section class="producto-informacion">
+
+
+            <!-- ENCABEZADO -->
+
+            <div class="producto-encabezado">
+
+                <span id="producto-categoria"></span>
+
+                <h1 id="producto-nombre"></h1>
+
+                <p id="producto-ingredientes-principales"></p>
+
+                <div
+                    class="producto-precio"
+                    id="producto-precio"
+                ></div>
+
+            </div>
+
+
+            <!-- DESCRIPCIÓN -->
+
+            <section class="producto-seccion" id="descripcion">
+
+                <h2>Descripción</h2>
+
+                <div id="producto-descripcion">
+
+                    <p>Cargando descripción...</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- BENEFICIOS CLAVE -->
+
+            <section class="producto-seccion" id="beneficios">
+
+                <h2>Beneficios clave</h2>
+
+                <div id="producto-beneficios">
+
+                    <p>Cargando beneficios...</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- INFORMACIÓN NUTRICIONAL -->
+
+            <section class="producto-seccion" id="nutricion">
+
+                <h2>Información nutricional</h2>
+
+                <div id="producto-nutricion">
+
+                    <p>Cargando información nutricional...</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- USO SUGERIDO -->
+
+            <section class="producto-seccion" id="uso">
+
+                <h2>Uso sugerido</h2>
+
+                <div id="producto-uso">
+
+                    <p>Cargando uso sugerido...</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- DETALLES DEL PRODUCTO -->
+
+            <section class="producto-seccion" id="detalles">
+
+                <h2>Detalles del producto</h2>
+
+                <div id="producto-detalles">
+
+                    <p>Cargando detalles...</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 BOTONES DE ACCIÓN
+            ====================================== -->
+
+            <div class="producto-acciones">
+
+                <!-- CONSULTAR POR WHATSAPP -->
+
+                <a
+    href="https://wa.me/593998712321"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn-consultar"
+    id="btn-consultar-whatsapp"
+>
+    <i class="fa-brands fa-whatsapp"></i>
+    ¿Tienes dudas? ¡Pregúntanos!
+</a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================
+         PRODUCTOS RELACIONADOS
+    ====================================== -->
+
+<section class="productos-relacionados" id="productos-relacionados">
+
+    <div class="container">
+
+        <!-- ENCABEZADO -->
+
+        <div class="relacionados-encabezado">
+
+            <span>DESCUBRE MÁS</span>
+
+            <h2>También te puede interesar</h2>
+
+            <p>
+                Explora otros productos que comparten objetivos
+                y beneficios similares.
+            </p>
+
+        </div>
+
+        <!-- PRODUCTOS GENERADOS DESDE JAVASCRIPT -->
+
+        <div class="relacionados-grid" id="relacionados-grid">
+
+            <!-- Las tarjetas se generan automáticamente desde JavaScript -->
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-top">
+
+
+                <!-- LADO IZQUIERDO -->
+
+                <div class="footer-brand">
+
+                    <img
+                        src="img/LOGO-FAKULTI-BLANCO.png"
+                        alt="Fakulti"
+                    >
+
+                    <p>
+                        Creemos en el poder de la ciencia y la naturaleza
+                        para mejorar el bienestar diario.
+                    </p>
+
+
+                    <!-- REDES SOCIALES -->
+
+                    <div class="social-links">
+
+                        <a
+                            href="https://www.facebook.com/fakultiEC"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Facebook"
+                        >
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+
+                        <a
+                            href="https://www.instagram.com/fakultiec/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
+                        >
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CATEGORÍAS -->
+
+                <div class="footer-column">
+
+                    <h3>Categorías</h3>
+
+                    <a href="catalogo.html?objetivo=performance">
+                        Performance
+                    </a>
+
+                    <a href="catalogo.html?objetivo=digestive">
+                        Digestive
+                    </a>
+
+                    <a href="catalogo.html?objetivo=beauty">
+                        Beauty Anti-Age
+                    </a>
+
+                    <a href="catalogo.html?objetivo=longevity">
+                        Longevity
+                    </a>
+
+                    <a href="catalogo.html?objetivo=relax">
+                        Relax
+                    </a>
+
+                    <a href="catalogo.html?objetivo=immunity">
+                        Immunity
+                    </a>
+
+                    <a href="catalogo.html?objetivo=pets">
+                        Pets
+                    </a>
+
+                </div>
+
+
+
+                <!-- CONTACTO -->
+
+                <div class="footer-column">
+
+                    <h3>Contáctanos</h3>
+
+                    <p>+593 99 871 2321</p>
+
+                    <p>info@fakultisupplements.com</p>
+
+                    <p>
+                        Quito: Av. de los Shyris y Av. Isla Floreana
+                    </p>
+
+                    <p>
+                        Guayaquil: Av. Francisco de Orellana y José Castillo,
+                        Torre Millenium, piso 6, of. 611
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CERTIFICACIONES -->
+
+            <div class="footer-certificaciones">
+
+                <h4>Certificaciones</h4>
+
+                <img
+                    src="img/CERTIFICACIONES.png"
+                    alt="Certificaciones FDA, BPM, SGS e IPD"
+                    class="certificaciones-img"
+                >
+
+            </div>
+
+
+
+            <!-- FOOTER INFERIOR -->
+
+            <div class="footer-bottom">
+
+                <p class="footer-legal">
+
+                    Los productos Fakulti son suplementos alimenticios,
+                    no medicamentos. Consulta a tu médico antes de
+                    consumirlos si estás embarazada, en lactancia
+                    o en tratamiento.
+
+                </p>
+
+
+                <p class="footer-copyright">
+
+                    © 2026 Fakulti. Todos los derechos reservados.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="assets/js/producto.js"></script>
+
+</body>
+
+</html>

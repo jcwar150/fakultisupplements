@@ -1,0 +1,511 @@
+/* =====================================
+   PRESENTACIÓN CATÁLOGO
+===================================== */
+
+.catalogo-hero {
+
+    background: #F5F5F0;
+
+    padding: 80px 0;
+
+}
+
+.catalogo-subtitulo {
+
+    display: block;
+
+    color: #203D30;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+
+}
+
+.catalogo-hero h1 {
+
+    color: #203D30;
+
+    font-size: 3.5rem;
+
+    font-weight: 800;
+
+    margin-bottom: 20px;
+
+}
+
+.catalogo-hero p {
+
+    color: #777777;
+
+    font-size: 1.1rem;
+
+    max-width: 650px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =====================================
+   CATÁLOGO GENERAL
+===================================== */
+
+.catalogo {
+
+    background: #FFFFFF;
+
+    padding: 70px 0 100px;
+
+}
+
+
+/* =====================================
+   CATEGORÍAS
+===================================== */
+
+.catalogo-categorias {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 60px;
+
+}
+
+.categoria-btn {
+
+    background: #F5F5F0;
+
+    border: 1px solid #E7E7E0;
+
+    padding: 12px 22px;
+
+    border-radius: 999px;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: #203D30;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+.categoria-btn:hover {
+
+    background: #E7E7E0;
+
+}
+
+.categoria-btn.active {
+
+    background: #203D30;
+
+    color: #FFFFFF;
+
+    border-color: #203D30;
+
+}
+
+
+/* =====================================
+   ENCABEZADO PRODUCTOS
+===================================== */
+
+.catalogo-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 35px;
+
+}
+
+.catalogo-header h2 {
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    color: #171717;
+
+    margin-bottom: 8px;
+
+}
+
+.catalogo-header p {
+
+    color: #777777;
+
+    font-size: .95rem;
+
+}
+
+
+/* =====================================
+   GRID PRODUCTOS
+===================================== */
+
+.catalogo-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 30px;
+
+}
+
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.catalogo-card {
+
+    min-width: 0;
+
+    transition: .3s;
+
+}
+
+.catalogo-card:hover {
+
+    transform: translateY(-6px);
+
+}
+
+
+/* =====================================
+   IMÁGENES
+===================================== */
+
+.catalogo-imagen {
+
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background: #F5F5F0;
+    border-radius: 24px;
+    overflow: hidden;
+    margin-bottom: 20px;
+
+}
+
+.catalogo-imagen img {
+
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 20px;
+    transition: opacity .4s ease, transform .4s ease;
+
+}
+
+/* IMAGEN PRINCIPAL */
+
+.catalogo-img-principal {
+
+    opacity: 1;
+    z-index: 2;
+
+}
+
+/* IMAGEN DE BENEFICIOS */
+
+.catalogo-img-hover {
+
+    opacity: 0;
+    z-index: 1;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: contain;
+
+    padding: 5px !important;
+
+    transform: scale(1);
+
+}
+
+/* EFECTO HOVER */
+
+.catalogo-imagen:hover .catalogo-img-principal {
+
+    opacity: 0;
+
+}
+
+.catalogo-imagen:hover .catalogo-img-hover {
+
+    opacity: 1;
+    transform: scale(1.10);
+
+}
+
+/* =====================================
+   INFORMACIÓN PRODUCTO
+===================================== */
+
+.catalogo-categoria {
+
+    display: block;
+
+    color: #203D30;
+
+    font-size: .85rem;
+
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+}
+
+.catalogo-info h3 {
+
+    font-size: 1.2rem;
+
+    font-weight: 800;
+
+    color: #171717;
+
+    margin-bottom: 10px;
+
+}
+
+.catalogo-info p {
+
+    color: #777777;
+
+    font-size: .95rem;
+
+    line-height: 1.5;
+
+}
+
+.catalogo-detalle {
+
+    display: inline-block;
+
+    color: #203D30;
+
+    font-weight: 700;
+
+    margin-top: 15px;
+
+    border-bottom: 2px solid #A8D500;
+
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .catalogo-grid {
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .catalogo-hero h1 {
+
+        font-size: 2.5rem;
+
+    }
+
+    .catalogo-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .catalogo-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+/* =====================================
+   TARJETA CLICABLE
+===================================== */
+
+.catalogo-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    color: inherit;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+}
+
+.catalogo-card:focus-visible {
+
+    outline: 3px solid #A8D500;
+
+    outline-offset: 6px;
+
+    border-radius: 24px;
+
+}
+
+
+/* =====================================
+   INFORMACIÓN
+===================================== */
+
+.catalogo-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+}
+
+.catalogo-info h3 {
+
+    margin-bottom: 10px;
+
+}
+
+.catalogo-info p {
+
+    margin-bottom: 15px;
+
+}
+
+
+/* =====================================
+   PRECIO
+===================================== */
+
+.catalogo-precio {
+
+    margin-top: auto;
+
+    padding-top: 15px;
+
+    font-size: 1.25rem;
+
+    font-weight: 800;
+
+    color: #203D30;
+
+}
+
+
+/* =====================================
+   BOTÓN MÁS INFORMACIÓN
+===================================== */
+
+.catalogo-boton {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-top: 20px;
+
+    padding: 13px 20px;
+
+    background: #203D30;
+
+    color: #FFFFFF;
+
+    border-radius: 999px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition: .3s;
+
+}
+
+.catalogo-card:hover .catalogo-boton {
+
+    background: #162B22;
+
+}
+
+
+/* =====================================
+   HOVER DE IMÁGENES
+===================================== */
+
+.catalogo-card.tiene-hover:hover
+.catalogo-img-principal {
+
+    opacity: 0;
+
+}
+
+.catalogo-card.tiene-hover:hover
+.catalogo-img-hover {
+
+    opacity: 1;
+
+}
+
+
+/* =====================================
+   SIN PRODUCTOS
+===================================== */
+
+.catalogo-vacio {
+
+    grid-column: 1 / -1;
+
+    padding: 60px 20px;
+
+    text-align: center;
+
+    color: #777777;
+
+    background: #F5F5F0;
+
+    border-radius: 20px;
+
+}

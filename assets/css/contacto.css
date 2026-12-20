@@ -1,0 +1,199 @@
+.banner {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.contact-section {
+    padding: 30px 8%;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.contact-title h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact-title p {
+    color: #666;
+    margin-bottom: 45px;
+}
+
+/* Contactos principales */
+
+.contact-main {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 65px;
+}
+
+.contact-card {
+    background: white;
+    width: 300px;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+}
+
+.contact-card i {
+    font-size: 45px;
+    color: #25D366;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.contact-card span {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+}
+
+/* Redes sociales */
+
+.social-section h2 {
+    margin-bottom: 20px;
+    font-size: 25px;
+    padding: 0px 0px
+}
+
+.social-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-card {
+    width: 170px;
+    padding: 15px 15px;
+    background: white;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.social-card:hover {
+    transform: translateY(-8px);
+}
+
+.social-card i {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.instagram i {
+    color: #E1306C;
+}
+
+.facebook i {
+    color: #1877F2;
+}
+
+.social-card h3 {
+    font-size: 17px;
+}
+
+/* Sección de locales */
+
+.locations-section {
+    padding: 0px 2%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.locations-title h2 {
+    font-size: 32px;
+    margin-bottom: 0px;
+}
+
+.locations-title p {
+    color: #666;
+    margin-bottom: 45px;
+}
+
+/* Contenedor de los locales */
+
+.locations-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* Tarjetas */
+
+.location-card {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.location-card h3 {
+    text-align: center;
+    padding: 20px;
+    font-size: 22px;
+}
+
+.location-card iframe {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+.location-info {
+    padding: 20px 20px;
+}
+
+.location-info h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.location-info p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.separador {
+    height: 20px;
+}
+
+/* Diseño adaptable a celulares */
+
+@media (max-width: 768px) {
+
+    .locations-container {
+        grid-template-columns: 1fr;
+    }
+
+}

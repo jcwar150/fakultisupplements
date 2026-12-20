@@ -1,0 +1,704 @@
+/* =====================================
+   HERO SLIDER
+===================================== */
+
+.hero-slider {
+
+    width: 100%;
+
+    background: #F5F5F0;
+}
+
+.slider {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 500px;
+
+    overflow: hidden;
+}
+
+.slide {
+
+    position: absolute;
+
+    inset: 0;
+
+    opacity: 0;
+
+    transition: opacity .5s ease;
+}
+
+.slide.active {
+
+    opacity: 1;
+
+    z-index: 2;
+}
+
+.slide img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.slider-dots {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    left: 40px;
+
+    display: flex;
+
+    gap: 12px;
+
+    z-index: 10;
+}
+
+.dot {
+
+    width: 12px;
+
+    height: 12px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.5);
+
+    cursor: pointer;
+}
+
+.dot.active {
+
+    background: #FFFFFF;
+}
+
+.slider-controls {
+
+    position: absolute;
+
+    bottom: 20px;
+
+    right: 40px;
+
+    display: flex;
+
+    gap: 10px;
+
+    z-index: 10;
+}
+
+.slider-controls button {
+
+    width: 50px;
+
+    height: 50px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.9);
+
+    cursor: pointer;
+
+    font-size: 20px;
+
+    color: #203D30;
+
+    transition: .3s;
+}
+
+.slider-controls button:hover {
+
+    background: #203D30;
+
+    color: white;
+}
+
+/* =====================================
+   OBJETIVOS
+===================================== */
+
+.objetivos {
+
+    background: #F5F5F0;
+
+    padding: 90px 0;
+}
+
+.objetivos-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    margin-bottom: 60px;
+}
+
+.objetivos-subtitle {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #203D30;
+
+    font-size: 15px;
+
+    font-weight: 700;
+}
+
+.objetivos-title h2 {
+
+    font-size: 3.2rem;
+
+    font-weight: 800;
+
+    color: #171717;
+
+    line-height: 1.1;
+}
+
+.objetivos-link {
+
+    color: #203D30;
+
+    font-weight: 700;
+
+    border-bottom: 2px solid #A8D500;
+
+    padding-bottom: 4px;
+}
+
+.objetivos-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(7, 1fr);
+
+    gap: 25px;
+}
+
+.objetivo-card {
+
+    text-align: center;
+
+    color: inherit;
+}
+
+.objetivo-circle {
+
+    width: 120px;
+
+    height: 120px;
+
+    border-radius: 50%;
+
+    background: #EFEDE8;
+
+    margin: 0 auto 24px auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 42px;
+
+    color: #203D30;
+
+    transition: .3s;
+}
+
+.objetivo-card h3 {
+
+    font-size: 1.1rem;
+
+    margin-bottom: 8px;
+
+    color: #171717;
+
+    font-weight: 700;
+}
+
+.objetivo-card p {
+
+    color: #777777;
+
+    font-size: .95rem;
+
+    line-height: 1.4;
+}
+
+.objetivo-card:hover .objetivo-circle {
+
+    background: #203D30;
+
+    color: white;
+
+    transform: translateY(-8px);
+}
+
+/* =====================================
+   PRODUCTOS DESTACADOS
+===================================== */
+
+.destacados {
+
+    background: #FFFFFF;
+
+    padding: 90px 0;
+}
+
+.destacados-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+    margin-bottom: 50px;
+}
+
+.destacados-subtitle {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #203D30;
+
+    font-weight: 700;
+}
+
+.destacados-header h2 {
+
+    font-size: 3rem;
+
+    font-weight: 800;
+
+    color: #171717;
+}
+
+.destacados-link {
+
+    color: #203D30;
+
+    font-weight: 700;
+
+    border-bottom: 2px solid #A8D500;
+
+    padding-bottom: 4px;
+}
+
+.destacados-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 30px;
+}
+
+.producto-card {
+
+    transition: .3s;
+}
+
+.producto-card:hover {
+
+    transform: translateY(-8px);
+}
+
+/* =====================================
+   IMAGENES PRODUCTOS
+===================================== */
+
+/* =====================================
+   IMÁGENES DE PRODUCTOS
+===================================== */
+
+.producto-imagen {
+
+    position: relative;
+    width: 100%;
+    height: 250px;
+    background: #F5F5F0;
+    border-radius: 24px;
+    overflow: hidden;
+
+}
+
+.img-principal,
+.img-hover {
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    padding: 20px;
+
+    transition: opacity .4s ease, transform .4s ease;
+
+}
+
+/* IMAGEN PRINCIPAL */
+
+.img-principal {
+
+    opacity: 1;
+    z-index: 2;
+
+}
+
+/* IMAGEN DE BENEFICIOS */
+
+.img-hover {
+
+    opacity: 0;
+    z-index: 1;
+
+    padding: 5px;
+
+    transform: scale(1);
+
+}
+
+/* EFECTO HOVER */
+
+.producto-imagen:hover .img-principal {
+
+    opacity: 0;
+
+}
+
+.producto-imagen:hover .img-hover {
+
+    opacity: 1;
+    transform: scale(1.15);
+
+}
+
+/* =====================================
+   INFORMACIÓN DEL PRODUCTO
+===================================== */
+
+.producto-categoria {
+
+    display: block;
+    margin-top: 15px;
+    color: #203D30;
+    font-size: .85rem;
+
+}
+
+.producto-info h3 {
+
+    margin-top: 10px;
+    font-size: 1.25rem;
+    color: #171717;
+
+}
+
+.producto-info p {
+
+    margin-top: 10px;
+    color: #777777;
+    line-height: 1.5;
+
+}
+
+/* =====================================
+   BARRA BENEFICIOS
+===================================== */
+
+.beneficios-bar {
+
+    background: #FFFFFF;
+
+    border-top: 1px solid #E7E7E0;
+
+    border-bottom: 1px solid #E7E7E0;
+}
+
+.beneficios-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 30px;
+
+    padding: 35px 0;
+}
+
+.beneficio-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.beneficio-icon {
+
+    font-size: 28px;
+
+    color: #203D30;
+}
+
+.beneficio-item h4 {
+
+    font-size: 1rem;
+
+    font-weight: 700;
+
+    color: #171717;
+
+    margin-bottom: 4px;
+}
+
+.beneficio-item p {
+
+    font-size: .9rem;
+
+    color: #777777;
+}
+
+.beneficio-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.beneficio-icon img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* =========*===========================
+   CIE*CIA
+==============================*====== */
+
+.ciencia {
+
+    width: 100%;
+
+    padding: 0;
+}
+
+.ciencia-banner {
+
+    width: 100%;
+
+    overflow: hidden;
+}
+
+.ciencia-banner img {
+
+    width: 100%;
+
+    height: 400px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+/* =====================================
+   PUNTOS DE VENTA
+===================================== */
+
+.puntos-venta {
+
+    background: #F5F5F0;
+
+    padding: 100px 0;
+}
+
+.puntos-subtitle {
+
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: #203D30;
+
+    font-size: 20px;
+
+    font-weight: 700;
+}
+
+.puntos-venta h2 {
+
+    font-size: 3rem;
+
+    font-weight: 700;
+
+    color: #171717;
+
+    margin-bottom: 20px;
+
+    line-height: 1.1;
+}
+
+.puntos-description {
+
+    font-size: 1.2rem;
+
+    color: #777777;
+
+    margin-bottom: 50px;
+}
+
+/* GRID DE 6 PUNTOS DE VENTA */
+
+.puntos-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+/* TARJETAS */
+
+.punto-card {
+
+    height: 160px;
+
+    background: white;
+
+    border-radius: 24px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 25px;
+
+    transition: .3s;
+}
+
+.punto-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+/* LOGOS */
+
+.punto-card img {
+
+    max-width: 100%;
+
+    max-height: 180px;
+
+    width: auto;
+
+    height: auto;
+
+    object-fit: contain;
+}
+
+/* TABLETS */
+
+@media (max-width: 992px) {
+
+    .puntos-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 576px) {
+
+    .puntos-venta {
+
+        padding: 70px 0;
+
+    }
+
+    .puntos-venta h2 {
+
+        font-size: 2.2rem;
+
+    }
+
+    .puntos-description {
+
+        font-size: 1rem;
+
+        margin-bottom: 35px;
+
+    }
+
+    .puntos-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 15px;
+
+    }
+
+    .punto-card {
+
+        height: 120px;
+
+        padding: 15px;
+
+        border-radius: 18px;
+
+    }
+
+    .punto-card img {
+
+        max-height: 85px;
+
+    }
+
+}
+
+.producto-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.producto-card:hover {
+    text-decoration: none;
+}
+
+.producto-card h3,
+.producto-card p {
+    color: inherit;
+}
+
+
