@@ -1,0 +1,635 @@
+/* =====================================
+   TIPOGRAFÍA GENERAL ERA
+===================================== */
+
+body {
+    font-family: 'Manrope', sans-serif;
+}
+
+body * {
+    font-family: inherit;
+}
+
+
+/* =====================================
+   BANNER ERA
+===================================== */
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* CONTENEDOR DEL BOTÓN */
+
+.banner-content {
+    position: absolute;
+    left: 6%;
+    bottom: 30px;
+    z-index: 2;
+}
+
+/* BOTÓN WHATSAPP */
+
+.btn-agendar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 28px;
+    background: #25D366;
+    color: #FFFFFF;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-agendar:hover {
+    background: #1DA851;
+    transform: translateY(-3px);
+}
+
+.btn-agendar i {
+    font-size: 21px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .banner {
+        height: 300px;
+    }
+
+    .banner-content {
+        left: 5%;
+        bottom: 20px;
+    }
+
+    .btn-agendar {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+}
+
+/* =====================================
+   SECCIÓN BIENVENIDA ERA
+===================================== */
+
+.era-bienvenida {
+
+    width: 100%;
+    background: #F5F6F0;
+
+    padding: 65px 25px;
+
+    box-sizing: border-box;
+
+}
+
+.era-bienvenida-container {
+
+    max-width: 1120px;
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 55px;
+
+}
+
+
+/* =====================================
+   COLUMNA IZQUIERDA
+===================================== */
+
+.era-presentacion h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #17251B;
+    margin: 0 0 15px;
+    line-height: 1.2;
+}
+
+.era-presentacion h2 span {
+    color: #668B45;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.era-descripcion {
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    line-height: 1.65;
+
+    color: #424842;
+
+    margin: 0 0 13px;
+
+}
+
+
+/* =====================================
+   NOTA INFORMATIVA
+===================================== */
+
+.era-nota {
+
+    background: #FFFFFF;
+
+    padding: 14px 16px;
+
+    border-radius: 13px;
+
+}
+
+.era-nota p {
+
+    font-size: 13px;
+
+    line-height: 1.65;
+
+    color: #38443C;
+
+    margin: 0;
+
+}
+
+.era-nota strong {
+
+    font-weight: 800;
+
+}
+
+
+/* =====================================
+   COLUMNA DERECHA
+===================================== */
+
+.era-pasos {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.era-paso-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    width: 100%;
+
+    min-height: 76px;
+
+    padding: 14px 17px;
+
+    background: #FFFFFF;
+
+    border-radius: 16px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =====================================
+   ICONOS
+===================================== */
+
+.era-icono {
+
+    width: 43px;
+    height: 43px;
+
+    min-width: 43px;
+
+    border-radius: 50%;
+
+    background: #193E2D;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #A8D94E;
+
+    font-size: 17px;
+
+}
+
+
+/* =====================================
+   TEXTO DE TARJETAS
+===================================== */
+
+.era-paso-texto h3 {
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    color: #202820;
+
+    margin: 0 0 3px;
+
+}
+
+.era-paso-texto p {
+
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    color: #737773;
+
+    margin: 0;
+
+}
+
+
+/* =====================================
+   RESPONSIVE TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .era-bienvenida-container {
+
+        gap: 30px;
+
+    }
+
+    .era-presentacion h2 {
+
+        font-size: 30px;
+
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE CELULARES
+===================================== */
+
+@media (max-width: 650px) {
+
+    .era-bienvenida {
+
+        padding: 40px 20px;
+
+    }
+
+    .era-bienvenida-container {
+
+        grid-template-columns: 1fr;
+
+        gap: 28px;
+
+    }
+
+    .era-presentacion h2 {
+
+        font-size: 31px;
+
+    }
+
+    .era-descripcion {
+
+        font-size: 14px;
+
+    }
+
+    .era-nota {
+
+        padding: 13px 15px;
+
+    }
+
+    .era-pasos {
+
+        gap: 12px;
+
+    }
+
+    .era-paso-card {
+
+        min-height: 80px;
+
+        padding: 13px;
+
+        gap: 13px;
+
+    }
+
+    .era-icono {
+
+        width: 42px;
+        height: 42px;
+
+        min-width: 42px;
+
+    }
+
+    .era-paso-texto h3 {
+
+        font-size: 14px;
+
+    }
+
+    .era-paso-texto p {
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+/* =====================================
+   CELULARES PEQUEÑOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .era-bienvenida {
+
+        padding: 35px 15px;
+
+    }
+
+    .era-presentacion h2 {
+
+        font-size: 27px;
+
+    }
+
+}
+
+/* =====================================
+   SECCIÓN DE MEDICIONES ERA
+===================================== */
+
+.era-revision {
+
+    width: 100%;
+    background: #FFFFFF;
+    padding: 55px 25px 65px;
+    box-sizing: border-box;
+
+}
+
+.era-revision-container {
+
+    max-width: 1120px;
+    margin: 0 auto;
+
+}
+
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.era-revision-header {
+
+    max-width: 550px;
+    margin-bottom: 30px;
+
+}
+
+.era-revision-header h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #17251B;
+    margin: 0 0 10px;
+    line-height: 1.2;
+}
+
+.era-revision-header p {
+
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555A55;
+
+    margin: 0;
+
+}
+
+
+/* =====================================
+   GRID DE TARJETAS
+===================================== */
+
+.era-revision-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 15px;
+
+}
+
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.era-revision-card {
+
+    background: #F5F6F0;
+
+    border-radius: 17px;
+
+    padding: 20px;
+
+    min-height: 155px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =====================================
+   IMÁGENES
+===================================== */
+
+.era-revision-imagen {
+
+    width: 37px;
+    height: 37px;
+
+    border-radius: 11px;
+
+    background: #A8D900;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 12px;
+
+    overflow: hidden;
+
+}
+
+.era-revision-imagen img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    padding: 7px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =====================================
+   TEXTOS
+===================================== */
+
+.era-revision-card h3 {
+
+    font-size: 14px;
+    font-weight: 800;
+
+    line-height: 1.3;
+
+    color: #202820;
+
+    margin: 0 0 9px;
+
+}
+
+.era-revision-card p {
+
+    font-size: 12px;
+
+    line-height: 1.55;
+
+    color: #666B66;
+
+    margin: 0;
+
+}
+
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .era-revision-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 15px;
+
+    }
+
+}
+
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .era-revision {
+
+        padding: 40px 20px 50px;
+
+    }
+
+    .era-revision-header {
+
+        margin-bottom: 25px;
+
+    }
+
+    .era-revision-header h2 {
+
+        font-size: 29px;
+
+    }
+
+    .era-revision-header p {
+
+        font-size: 13px;
+
+    }
+
+    .era-revision-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+
+    }
+
+    .era-revision-card {
+
+        min-height: auto;
+
+        padding: 18px;
+
+    }
+
+}
+
+
+/* =====================================
+   CELULARES PEQUEÑOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .era-revision-header h2 {
+
+        font-size: 26px;
+
+    }
+
+}

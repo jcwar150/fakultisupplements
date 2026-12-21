@@ -149,12 +149,12 @@
     "precio": 17.92,
 
     "imagenPrincipal": "img/Caja x 12 sachets.png",
-    "imagenHover": "img/beneficios/coconut beneficios.jpeg",
+    "imagenHover": "img/beneficios/coconut beneficios.png",
 
     "imagenes": [
         "img/Caja x 12 sachets.png",
         "img/tabla_nutricion/coconut.png",
-        "img/beneficios/coconut beneficios.jpeg"
+        "img/beneficios/coconut beneficios.png"
     ],
 
     "ingredientesPrincipales": "Agua de coco microencapsulada, minerales esenciales y un delicioso sabor a coco.",
