@@ -452,3 +452,472 @@ section{
     font-size: .8rem;
 }
 
+/* =====================================
+   RESPONSIVE GLOBAL
+===================================== */
+
+
+/* =====================================
+   PANTALLAS GRANDES
+===================================== */
+
+@media (min-width: 1400px) {
+
+    .container {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+}
+
+
+/* =====================================
+   LAPTOPS
+===================================== */
+
+@media (max-width: 1200px) {
+
+    /* HEADER */
+
+    .header .container {
+        gap: 20px;
+        min-height: 85px;
+    }
+
+    .logo,
+    .logo img {
+        width: 150px;
+    }
+
+    .nav-links {
+        gap: 22px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .search-box input {
+        width: 190px;
+    }
+
+    .btn-whatsapp {
+        padding: 0 18px;
+        font-size: 13px;
+    }
+
+    /* FOOTER */
+
+    .footer-top {
+        gap: 35px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS GRANDES
+===================================== */
+
+@media (max-width: 1024px) {
+
+    /* CONTAINER */
+
+    .container {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    /* HEADER */
+
+    .header .container {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 15px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .logo,
+    .logo img {
+        width: 145px;
+    }
+
+    .navbar {
+        order: 3;
+        flex: 0 0 100%;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 30px;
+        padding: 10px 0;
+    }
+
+    .search-box input {
+        width: 190px;
+    }
+
+    /* TITULOS */
+
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding-top: 60px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 30px;
+    }
+
+    .footer-brand img {
+        width: 155px;
+    }
+
+    .footer-certificaciones {
+        gap: 20px;
+    }
+
+    .certificaciones-img {
+        max-width: 380px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS Y PANTALLAS MEDIANAS
+===================================== */
+
+@media (max-width: 768px) {
+
+    /* CONTAINER */
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* HEADER */
+
+    .header .container {
+        gap: 15px;
+        min-height: auto;
+    }
+
+    .logo,
+    .logo img {
+        width: 130px;
+    }
+
+    .search-box {
+        flex: 1;
+        max-width: 250px;
+    }
+
+    .search-box input {
+        width: 100%;
+        height: 42px;
+        font-size: 13px;
+    }
+
+    .btn-whatsapp {
+        height: 42px;
+        padding: 0 16px;
+        font-size: 12px;
+    }
+
+    .navbar {
+        width: 100%;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .navbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links {
+        justify-content: flex-start;
+        gap: 25px;
+        width: max-content;
+        min-width: 100%;
+        padding: 12px 5px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    /* TITULOS */
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .section-subtitle {
+        font-size: .95rem;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 55px 0 15px;
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+        padding-bottom: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-brand img {
+        width: 150px;
+        margin-bottom: 20px;
+    }
+
+    .footer-brand p {
+        max-width: 500px;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .footer-column h3 {
+        font-size: 1rem;
+    }
+
+    .footer-column a,
+    .footer-column p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .social-links a {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* CERTIFICACIONES */
+
+    .footer-certificaciones {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 25px 0;
+    }
+
+    .footer-certificaciones h4 {
+        font-size: 16px;
+    }
+
+    .certificaciones-img {
+        max-width: 400px;
+    }
+
+    /* FOOTER INFERIOR */
+
+    .footer-bottom {
+        padding-top: 20px;
+    }
+
+    .footer-legal,
+    .footer-copyright {
+        font-size: 12px;
+    }
+
+}
+
+
+/* =====================================
+   MÓVILES
+===================================== */
+
+@media (max-width: 600px) {
+
+    /* CONTAINER */
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    /* HEADER */
+
+    .header .container {
+        gap: 12px;
+        padding-top: 12px;
+        padding-bottom: 10px;
+    }
+
+    .logo,
+    .logo img {
+        width: 115px;
+    }
+
+    .search-box {
+        order: 3;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .search-box input {
+        height: 40px;
+        padding: 0 15px;
+    }
+
+    .btn-whatsapp {
+        height: 38px;
+        padding: 0 13px;
+        font-size: 11px;
+    }
+
+    .navbar {
+        order: 4;
+    }
+
+    .nav-links {
+        gap: 22px;
+        padding: 10px 2px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    /* TITULOS */
+
+    .section-title {
+        font-size: 1.9rem;
+    }
+
+    .section-subtitle {
+        font-size: .9rem;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 45px 0 15px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-bottom: 30px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-brand img {
+        width: 140px;
+    }
+
+    .footer-brand p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .footer-column {
+        gap: 10px;
+    }
+
+    .footer-column h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .footer-column a,
+    .footer-column p {
+        font-size: 13px;
+    }
+
+    .social-links {
+        gap: 12px;
+    }
+
+    /* CERTIFICACIONES */
+
+    .footer-certificaciones {
+        gap: 15px;
+        padding: 25px 0;
+    }
+
+    .footer-certificaciones h4 {
+        font-size: 15px;
+    }
+
+    .certificaciones-img {
+        max-width: 100%;
+    }
+
+    /* FOOTER INFERIOR */
+
+    .footer-bottom {
+        padding-top: 18px;
+    }
+
+    .footer-legal {
+        font-size: 11px;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    .footer-copyright {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+}
+
+
+/* =====================================
+   MÓVILES PEQUEÑOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .logo,
+    .logo img {
+        width: 105px;
+    }
+
+    .btn-whatsapp {
+        padding: 0 10px;
+        font-size: 10px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .footer {
+        padding-top: 35px;
+    }
+
+}
+

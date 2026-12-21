@@ -318,43 +318,330 @@
 
 
 /* =====================================
-   RESPONSIVE
+   RESPONSIVE - CATÁLOGO FAKULTI
 ===================================== */
 
-@media (max-width: 1100px) {
+
+/* =====================================
+   PANTALLAS GRANDES
+   1400px en adelante
+===================================== */
+
+@media (min-width: 1400px) {
 
     .catalogo-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 35px;
+    }
 
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-
+    .catalogo-imagen {
+        height: 280px;
     }
 
 }
 
-@media (max-width: 768px) {
+
+/* =====================================
+   LAPTOPS
+   1100px - 1399px
+===================================== */
+
+@media (max-width: 1399px) {
+
+    .catalogo-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .catalogo-imagen {
+        height: 230px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS HORIZONTALES
+   901px - 1099px
+===================================== */
+
+@media (max-width: 1099px) {
+
+    .catalogo-hero {
+        padding: 65px 25px;
+    }
 
     .catalogo-hero h1 {
-
-        font-size: 2.5rem;
-
+        font-size: 3rem;
     }
 
     .catalogo-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
 
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .catalogo-imagen {
+        height: 230px;
+    }
 
-        gap: 20px;
-
+    .catalogo {
+        padding: 55px 25px 80px;
     }
 
 }
+
+
+/* =====================================
+   TABLETS VERTICALES
+   768px - 900px
+===================================== */
+
+@media (max-width: 900px) {
+
+    .catalogo-hero {
+        padding: 55px 25px;
+    }
+
+    .catalogo-hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .catalogo-hero p {
+        font-size: 1rem;
+    }
+
+    .catalogo {
+        padding: 50px 25px 70px;
+    }
+
+    .catalogo-categorias {
+        gap: 10px;
+        margin-bottom: 40px;
+    }
+
+    .categoria-btn {
+        padding: 11px 18px;
+        font-size: 13px;
+    }
+
+    .catalogo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .catalogo-imagen {
+        height: 250px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES GRANDES
+   481px - 767px
+===================================== */
+
+@media (max-width: 767px) {
+
+    .catalogo-hero {
+        padding: 45px 20px;
+    }
+
+    .catalogo-subtitulo {
+        font-size: 12px;
+        letter-spacing: 1.5px;
+        margin-bottom: 12px;
+    }
+
+    .catalogo-hero h1 {
+        font-size: 2.3rem;
+        margin-bottom: 15px;
+    }
+
+    .catalogo-hero p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .catalogo {
+        padding: 40px 20px 60px;
+    }
+
+    .catalogo-categorias {
+        gap: 9px;
+        margin-bottom: 35px;
+    }
+
+    .categoria-btn {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .catalogo-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .catalogo-header h2 {
+        font-size: 1.7rem;
+    }
+
+    .catalogo-header p {
+        font-size: 0.85rem;
+    }
+
+    .catalogo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .catalogo-imagen {
+        height: 190px;
+        border-radius: 18px;
+        margin-bottom: 14px;
+    }
+
+    .catalogo-imagen img {
+        padding: 12px;
+    }
+
+    .catalogo-img-hover {
+        padding: 5px !important;
+    }
+
+    .catalogo-categoria {
+        font-size: 0.75rem;
+    }
+
+    .catalogo-info h3 {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .catalogo-info p {
+        font-size: 0.82rem;
+        line-height: 1.5;
+    }
+
+    .catalogo-precio {
+        font-size: 1.1rem;
+    }
+
+    .catalogo-boton {
+        padding: 11px 12px;
+        font-size: 12px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES PEQUEÑOS
+   380px - 480px
+===================================== */
 
 @media (max-width: 480px) {
 
+    .catalogo-hero {
+        padding: 40px 18px;
+    }
+
+    .catalogo-hero h1 {
+        font-size: 2rem;
+    }
+
+    .catalogo-hero p {
+        font-size: 0.88rem;
+    }
+
+    .catalogo {
+        padding: 35px 15px 50px;
+    }
+
+    .catalogo-categorias {
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .categoria-btn {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+
     .catalogo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
 
+    .catalogo-imagen {
+        height: 155px;
+        border-radius: 15px;
+    }
+
+    .catalogo-imagen img {
+        padding: 8px;
+    }
+
+    .catalogo-info h3 {
+        font-size: 0.9rem;
+    }
+
+    .catalogo-info p {
+        font-size: 0.78rem;
+    }
+
+    .catalogo-precio {
+        font-size: 1rem;
+    }
+
+    .catalogo-boton {
+        padding: 10px 8px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES MUY PEQUEÑOS
+   Hasta 379px
+===================================== */
+
+@media (max-width: 379px) {
+
+    .catalogo-hero {
+        padding: 35px 15px;
+    }
+
+    .catalogo-hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .catalogo {
+        padding: 30px 12px 45px;
+    }
+
+    .catalogo-grid {
         grid-template-columns: 1fr;
+        gap: 25px;
+    }
 
+    .catalogo-imagen {
+        height: 230px;
+    }
+
+    .catalogo-info h3 {
+        font-size: 1.05rem;
+    }
+
+    .catalogo-info p {
+        font-size: 0.88rem;
+    }
+
+    .catalogo-boton {
+        font-size: 13px;
     }
 
 }
@@ -509,3 +796,29 @@
     border-radius: 20px;
 
 }
+
+/* =====================================
+   PROTECCIÓN CONTRA DESBORDAMIENTO
+===================================== */
+
+.catalogo,
+.catalogo-hero,
+.catalogo-grid,
+.catalogo-card {
+    box-sizing: border-box;
+}
+
+.catalogo-card,
+.catalogo-info {
+    min-width: 0;
+}
+
+.catalogo-info h3,
+.catalogo-info p {
+    overflow-wrap: break-word;
+}
+
+.catalogo-imagen img {
+    max-width: 100%;
+}
+

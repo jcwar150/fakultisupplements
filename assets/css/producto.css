@@ -434,94 +434,166 @@ body {
 }
 
 /* =====================================
-   TABLETS
+   RESPONSIVE - PÁGINA DE PRODUCTO
 ===================================== */
 
-@media (max-width: 992px) {
 
-    .producto-informacion {
-        padding: 50px 35px;
-    }
+/* =====================================
+   PANTALLAS GRANDES
+===================================== */
 
-    .producto-encabezado h1 {
-        font-size: 2.5rem;
+@media (min-width: 1400px) {
+
+    .producto-layout {
+        grid-template-columns: 1fr 1fr;
     }
 
     .producto-galeria {
-        padding: 25px;
-        gap: 15px;
+        padding: 50px;
+        gap: 30px;
     }
 
-    .producto-miniaturas img {
-        width: 60px;
-        height: 60px;
+    .producto-imagen-principal img {
+        max-width: 110%;
+        max-height: 110%;
+    }
+
+    .producto-informacion {
+        padding: 80px 75px;
+    }
+
+    .producto-encabezado h1 {
+        font-size: 3.5rem;
+    }
+
+    .relacionados-grid {
+        gap: 35px;
     }
 
 }
 
+
 /* =====================================
-   CELULARES
+   LAPTOPS
 ===================================== */
 
-@media (max-width: 768px) {
-
-    body {
-        overflow: auto;
-    }
-
-    .producto-layout {
-        display: flex;
-        flex-direction: column;
-        height: auto;
-        overflow: visible;
-    }
+@media (max-width: 1200px) {
 
     /* GALERÍA */
 
     .producto-galeria {
-        position: relative;
-        height: 480px;
-        padding: 25px 15px;
-        flex-direction: column;
-        gap: 15px;
+        padding: 30px;
+        gap: 18px;
     }
 
     .producto-imagen-principal {
-        width: 100%;
-        height: 350px;
-        transform: none;
-    }
-
-    /* MINIATURAS HORIZONTALES */
-
-    .producto-miniaturas {
-        flex-direction: row;
-        max-width: 100%;
-        max-height: none;
-        overflow-x: auto;
-        overflow-y: hidden;
+        transform: translateY(-25px);
     }
 
     .producto-miniaturas img {
-        width: 55px;
-        height: 55px;
+        width: 65px;
+        height: 65px;
     }
 
     /* INFORMACIÓN */
 
     .producto-informacion {
-        height: auto;
-        overflow: visible;
-        padding: 45px 25px;
+        padding: 60px 40px;
     }
 
     .producto-encabezado h1 {
-        font-size: 2.2rem;
+        font-size: 2.7rem;
+    }
+
+    .producto-precio {
+        font-size: 1.8rem;
+    }
+
+    /* RELACIONADOS */
+
+    .productos-relacionados {
+        padding: 70px 0;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 992px) {
+
+    /* DISTRIBUCIÓN */
+
+    .producto-layout {
+        grid-template-columns: 1fr 1fr;
+        min-height: 100vh;
+    }
+
+    /* GALERÍA */
+
+    .producto-galeria {
+        padding: 25px 18px;
+        gap: 12px;
+    }
+
+    .producto-imagen-principal {
+        height: 75%;
+        transform: translateY(-20px);
+    }
+
+    .producto-imagen-principal img {
+        max-width: 115%;
+        max-height: 115%;
+    }
+
+    .producto-miniaturas {
+        gap: 10px;
+    }
+
+    .producto-miniaturas img {
+        width: 55px;
+        height: 55px;
+        padding: 5px;
+    }
+
+    /* INFORMACIÓN */
+
+    .producto-informacion {
+        padding: 45px 30px;
     }
 
     .producto-encabezado {
         margin-bottom: 35px;
     }
+
+    .producto-encabezado h1 {
+        font-size: 2.3rem;
+    }
+
+    #producto-categoria {
+        font-size: 12px;
+    }
+
+    #producto-ingredientes-principales {
+        font-size: 1rem;
+    }
+
+    .producto-informacion h2 {
+        font-size: 1.4rem;
+    }
+
+    .producto-informacion p,
+    .producto-informacion li {
+        font-size: .9rem;
+    }
+
+    .producto-precio {
+        font-size: 1.7rem;
+    }
+
+    /* DETALLES */
 
     #producto-detalles {
         grid-template-columns: 1fr;
@@ -530,16 +602,143 @@ body {
     /* BOTONES */
 
     .producto-acciones {
-        flex-direction: column;
-        align-items: stretch;
+        gap: 12px;
+        flex-wrap: wrap;
     }
 
-    .btn-regresar,
     .btn-consultar {
+        padding: 13px 18px;
+        font-size: 13px;
+    }
+
+    /* RELACIONADOS */
+
+    .productos-relacionados {
+        padding: 60px 0;
+    }
+
+    .relacionados-grid {
+        grid-template-columns: repeat(2, minmax(0, 280px));
+        gap: 25px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS PEQUEÑAS
+===================================== */
+
+@media (max-width: 768px) {
+
+    /* DISTRIBUCIÓN PRINCIPAL */
+
+    .producto-layout {
+        display: flex;
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    /* GALERÍA */
+
+    .producto-galeria {
+        position: relative;
+        top: auto;
         width: 100%;
-        justify-content: center;
-        margin: 0;
-        box-sizing: border-box;
+        height: auto;
+        min-height: 430px;
+        padding: 25px 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .producto-imagen-principal {
+        width: 100%;
+        height: 320px;
+        flex: none;
+        transform: none;
+    }
+
+    .producto-imagen-principal img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    /* MINIATURAS HORIZONTALES */
+
+    .producto-miniaturas {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 12px;
+        max-height: none;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding: 8px 5px;
+    }
+
+    .producto-miniaturas img {
+        width: 65px;
+        height: 65px;
+        flex-shrink: 0;
+    }
+
+    /* INFORMACIÓN */
+
+    .producto-informacion {
+        width: 100%;
+        height: auto;
+        overflow: visible;
+        padding: 45px 35px;
+    }
+
+    .producto-encabezado {
+        margin-bottom: 35px;
+    }
+
+    .producto-encabezado h1 {
+        font-size: 2.4rem;
+    }
+
+    .producto-informacion section:not(.producto-encabezado) {
+        padding: 28px 0;
+    }
+
+    .producto-informacion h2 {
+        font-size: 1.4rem;
+    }
+
+    .producto-informacion p,
+    .producto-informacion li {
+        font-size: .95rem;
+    }
+
+    /* PRECIO */
+
+    .producto-precio {
+        font-size: 1.8rem;
+    }
+
+    /* DETALLES */
+
+    #producto-detalles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* BOTONES */
+
+    .producto-acciones {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 15px;
+    }
+
+    .btn-regresar {
+        margin-right: auto;
+    }
+
+    .btn-consultar {
+        margin-left: 0;
     }
 
     /* PRODUCTOS RELACIONADOS */
@@ -548,12 +747,265 @@ body {
         padding: 55px 20px;
     }
 
+    .productos-relacionados .container {
+        width: 100%;
+    }
+
+    .relacionados-encabezado {
+        margin-bottom: 35px;
+    }
+
     .relacionados-encabezado h2 {
-        font-size: 25px;
+        font-size: 27px;
+    }
+
+    .relacionados-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .relacionado-card img {
+        height: 200px;
+    }
+
+    .relacionado-card h3 {
+        font-size: 17px;
+        margin: 12px 15px 8px;
+    }
+
+    .relacionado-card p {
+        font-size: 13px;
+        margin: 0 15px 12px;
+    }
+
+    .relacionado-precio {
+        font-size: 17px;
+        margin: 0 15px 15px;
+    }
+
+}
+
+
+/* =====================================
+   MÓVILES
+===================================== */
+
+@media (max-width: 600px) {
+
+    /* GALERÍA */
+
+    .producto-galeria {
+        min-height: 380px;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .producto-imagen-principal {
+        height: 280px;
+    }
+
+    .producto-miniaturas img {
+        width: 58px;
+        height: 58px;
+    }
+
+    /* INFORMACIÓN */
+
+    .producto-informacion {
+        padding: 35px 22px;
+    }
+
+    .producto-encabezado {
+        margin-bottom: 30px;
+    }
+
+    .producto-encabezado h1 {
+        font-size: 2rem;
+        line-height: 1.15;
+    }
+
+    #producto-categoria {
+        font-size: 11px;
+        padding: 7px 14px;
+        margin-bottom: 15px;
+    }
+
+    #producto-ingredientes-principales {
+        font-size: .9rem;
+    }
+
+    .producto-informacion section:not(.producto-encabezado) {
+        padding: 25px 0;
+    }
+
+    .producto-informacion h2 {
+        font-size: 1.25rem;
+        margin-bottom: 15px;
+    }
+
+    .producto-informacion p,
+    .producto-informacion li {
+        font-size: .88rem;
+        line-height: 1.7;
+    }
+
+    /* PRECIO */
+
+    .producto-precio {
+        font-size: 1.7rem;
+        margin-top: 20px;
+    }
+
+    /* DETALLES */
+
+    #producto-detalles {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .detalle-item {
+        padding: 15px;
+    }
+
+    /* BOTONES */
+
+    .producto-acciones {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .btn-regresar {
+        width: 100%;
+        justify-content: center;
+        margin: 0;
+    }
+
+    .btn-consultar {
+        width: 100%;
+        padding: 14px 15px;
+        font-size: 14px;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    /* RELACIONADOS */
+
+    .productos-relacionados {
+        padding: 45px 15px;
+    }
+
+    .relacionados-encabezado {
+        margin-bottom: 30px;
+    }
+
+    .relacionados-encabezado h2 {
+        font-size: 23px;
+    }
+
+    .relacionados-encabezado p {
+        font-size: 13px;
     }
 
     .relacionados-grid {
         grid-template-columns: 1fr;
+        gap: 22px;
+        max-width: 350px;
+        margin: 0 auto;
     }
 
+    .relacionado-card img {
+        height: 240px;
+    }
+
+    .relacionado-card h3 {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =====================================
+   MÓVILES PEQUEÑOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    /* GALERÍA */
+
+    .producto-galeria {
+        min-height: 340px;
+        padding: 15px 12px;
+    }
+
+    .producto-imagen-principal {
+        height: 250px;
+    }
+
+    .producto-miniaturas img {
+        width: 52px;
+        height: 52px;
+    }
+
+    /* INFORMACIÓN */
+
+    .producto-informacion {
+        padding: 30px 16px;
+    }
+
+    .producto-encabezado h1 {
+        font-size: 1.8rem;
+    }
+
+    .producto-precio {
+        font-size: 1.5rem;
+    }
+
+    .producto-informacion h2 {
+        font-size: 1.15rem;
+    }
+
+    /* RELACIONADOS */
+
+    .relacionados-encabezado h2 {
+        font-size: 21px;
+    }
+
+    .relacionado-card img {
+        height: 210px;
+    }
+
+}
+
+
+/* =====================================
+   PROTECCIÓN CONTRA DESBORDAMIENTOS
+===================================== */
+
+.producto-layout,
+.producto-galeria,
+.producto-informacion,
+.productos-relacionados {
+    max-width: 100%;
+    min-width: 0;
+}
+
+.producto-informacion img,
+.relacionado-card img {
+    max-width: 100%;
+}
+
+.producto-encabezado h1,
+.producto-informacion h2,
+.relacionado-card h3 {
+    overflow-wrap: break-word;
+}
+
+#producto-nutricion {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#producto-nutricion table {
+    min-width: 280px;
 }

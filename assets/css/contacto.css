@@ -188,12 +188,427 @@
     height: 20px;
 }
 
-/* Diseño adaptable a celulares */
+/* =====================================
+   RESPONSIVE - CONTACTO FAKULTI
+===================================== */
+
+
+/* =====================================
+   PANTALLAS GRANDES
+   1400px en adelante
+===================================== */
+
+@media (min-width: 1400px) {
+
+    .banner {
+        height: 550px;
+    }
+
+    .contact-section {
+        padding: 40px 10%;
+    }
+
+    .contact-main {
+        gap: 35px;
+    }
+
+    .locations-container {
+        gap: 35px;
+    }
+
+}
+
+
+/* =====================================
+   LAPTOPS
+   1025px - 1399px
+===================================== */
+
+@media (max-width: 1399px) {
+
+    .banner {
+        height: 450px;
+    }
+
+    .contact-section {
+        padding: 35px 5%;
+    }
+
+    .contact-card {
+        width: 280px;
+    }
+
+    .locations-container {
+        gap: 25px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS HORIZONTALES
+   769px - 1024px
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .banner {
+        height: 380px;
+    }
+
+    .contact-section {
+        padding: 35px 4%;
+    }
+
+    .contact-title h2 {
+        font-size: 29px;
+    }
+
+    .contact-main {
+        gap: 20px;
+    }
+
+    .contact-card {
+        width: 260px;
+        padding: 30px 20px;
+    }
+
+    .social-container {
+        gap: 15px;
+    }
+
+    .social-card {
+        width: 150px;
+    }
+
+    .locations-section {
+        padding: 20px 3%;
+    }
+
+    .locations-title h2 {
+        font-size: 29px;
+    }
+
+    .locations-container {
+        gap: 20px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS VERTICALES
+   601px - 768px
+===================================== */
 
 @media (max-width: 768px) {
 
-    .locations-container {
-        grid-template-columns: 1fr;
+    .banner {
+        height: 320px;
     }
 
+    .contact-section {
+        padding: 35px 25px;
+    }
+
+    .contact-title h2 {
+        font-size: 27px;
+    }
+
+    .contact-title p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 35px;
+    }
+
+    .contact-main {
+        gap: 18px;
+        margin-bottom: 50px;
+    }
+
+    .contact-card {
+        width: 100%;
+        max-width: 380px;
+        padding: 28px 20px;
+    }
+
+    .contact-card i {
+        font-size: 38px;
+    }
+
+    .social-section h2 {
+        font-size: 23px;
+    }
+
+    .social-container {
+        gap: 12px;
+    }
+
+    .social-card {
+        width: 135px;
+        padding: 15px 10px;
+    }
+
+    .social-card i {
+        font-size: 35px;
+    }
+
+    .social-card h3 {
+        font-size: 15px;
+    }
+
+    .locations-section {
+        padding: 25px 20px;
+    }
+
+    .locations-title h2 {
+        font-size: 27px;
+    }
+
+    .locations-title p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 30px;
+    }
+
+    .locations-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .location-card {
+        width: 100%;
+    }
+
+    .location-card h3 {
+        font-size: 20px;
+    }
+
+    .location-card iframe {
+        height: 300px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES GRANDES
+   481px - 600px
+===================================== */
+
+@media (max-width: 600px) {
+
+    .banner {
+        height: 260px;
+    }
+
+    .contact-section {
+        padding: 30px 18px;
+    }
+
+    .contact-title h2 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .contact-title p {
+        font-size: 13px;
+        margin-bottom: 30px;
+    }
+
+    .contact-main {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        margin-bottom: 45px;
+    }
+
+    .contact-card {
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 25px 18px;
+    }
+
+    .contact-card i {
+        font-size: 36px;
+    }
+
+    .contact-card h3 {
+        font-size: 18px;
+    }
+
+    .contact-card p {
+        font-size: 13px;
+    }
+
+    .contact-card span {
+        font-size: 13px;
+        padding: 10px 20px;
+    }
+
+    .social-section h2 {
+        font-size: 21px;
+    }
+
+    .social-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .social-card {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 18px 8px;
+    }
+
+    .social-card i {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .social-card h3 {
+        font-size: 14px;
+    }
+
+    .locations-section {
+        padding: 20px 15px;
+    }
+
+    .locations-title h2 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .locations-title p {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .locations-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .location-card h3 {
+        font-size: 18px;
+        padding: 16px 10px;
+    }
+
+    .location-card iframe {
+        height: 250px;
+    }
+
+    .location-info {
+        padding: 18px;
+    }
+
+    .location-info h4 {
+        font-size: 16px;
+    }
+
+    .location-info p {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES PEQUEÑOS
+   Hasta 480px
+===================================== */
+
+@media (max-width: 480px) {
+
+    .banner {
+        height: 220px;
+    }
+
+    .contact-section {
+        padding: 25px 15px;
+    }
+
+    .contact-title h2 {
+        font-size: 23px;
+    }
+
+    .contact-card {
+        padding: 23px 15px;
+    }
+
+    .social-container {
+        gap: 10px;
+    }
+
+    .social-card {
+        padding: 15px 5px;
+    }
+
+    .locations-section {
+        padding: 20px 12px;
+    }
+
+    .location-card iframe {
+        height: 220px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES MUY PEQUEÑOS
+   Hasta 360px
+===================================== */
+
+@media (max-width: 360px) {
+
+    .banner {
+        height: 190px;
+    }
+
+    .contact-title h2 {
+        font-size: 21px;
+    }
+
+    .contact-card {
+        padding: 20px 12px;
+    }
+
+    .social-card h3 {
+        font-size: 12px;
+    }
+
+    .locations-title h2 {
+        font-size: 22px;
+    }
+
+    .location-card iframe {
+        height: 200px;
+    }
+
+}
+
+
+/* =====================================
+   PROTECCIÓN CONTRA DESBORDAMIENTO
+===================================== */
+
+.contact-section,
+.locations-section,
+.contact-card,
+.social-card,
+.location-card {
+    box-sizing: border-box;
+}
+
+.contact-card,
+.social-card,
+.location-card {
+    min-width: 0;
+}
+
+.contact-title p,
+.location-info p {
+    overflow-wrap: break-word;
 }
