@@ -148,13 +148,13 @@
     "descripcion": "Bebida que combina el auténtico sabor tropical del coco con una cuidadosa selección de minerales esenciales.",
     "precio": 17.92,
 
-    "imagenPrincipal": "img/Caja x 12 sachets.png",
-    "imagenHover": "img/beneficios/coconut beneficios.png",
+    "imagenPrincipal": "img/coconut.png",
+    "imagenHover": "img/beneficios/coconut beneficios.jpeg",
 
     "imagenes": [
-        "img/Caja x 12 sachets.png",
+        "img/coconut.png",
         "img/tabla_nutricion/coconut.png",
-        "img/beneficios/coconut beneficios.png"
+        "img/beneficios/coconut beneficios.jpeg"
     ],
 
     "ingredientesPrincipales": "Agua de coco microencapsulada, minerales esenciales y un delicioso sabor a coco.",

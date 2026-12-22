@@ -633,3 +633,602 @@ body * {
     }
 
 }
+
+/* =====================================
+   SECCIÓN NUTRICIONISTA
+===================================== */
+
+.nutricionista-section {
+    width: 100%;
+    padding: clamp(35px, 6vw, 80px) clamp(16px, 8vw, 120px);
+    background-color: #f5f5f0;
+    box-sizing: border-box;
+}
+
+.nutricionista-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+
+    align-items: center;
+    gap: clamp(25px, 4vw, 55px);
+}
+
+/* =====================================
+   IMAGEN
+===================================== */
+
+/* =====================================
+   IMAGEN NUTRICIONISTA
+===================================== */
+
+.nutricionista-imagen {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    max-height: 450px;
+
+    background-color: #e7e9df;
+
+    border-radius: clamp(12px, 2vw, 22px);
+
+    overflow: hidden;
+}
+
+.nutricionista-imagen img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+}
+
+/* =====================================
+   CONTENIDO
+===================================== */
+
+.nutricionista-contenido {
+    width: 100%;
+    min-width: 0;
+}
+
+.nutricionista-contenido h2 {
+    font-family: Georgia, serif;
+
+    font-size: clamp(27px, 3.2vw, 42px);
+    font-weight: 400;
+
+    line-height: 1.12;
+
+    color: #171717;
+
+    margin: 0 0 20px;
+}
+
+.nutricionista-contenido > p {
+    font-size: clamp(13px, 1.1vw, 15px);
+
+    line-height: 1.7;
+
+    color: #555;
+
+    margin: 0 0 20px;
+}
+
+/* =====================================
+   MENSAJE DESTACADO
+===================================== */
+
+.nutricionista-mensaje {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    background-color: #ffffff;
+
+    padding: clamp(13px, 1.5vw, 20px);
+
+    border-radius: 15px;
+}
+
+.nutricionista-mensaje p {
+    font-size: clamp(12px, 1vw, 14px);
+
+    line-height: 1.6;
+
+    color: #444;
+
+    margin: 0;
+}
+
+.nutricionista-mensaje strong {
+    color: #263c35;
+    font-weight: 700;
+}
+
+/* =====================================
+   PANTALLAS GRANDES
+===================================== */
+
+@media (min-width: 1600px) {
+
+    .nutricionista-container {
+        max-width: 1350px;
+    }
+
+}
+
+/* =====================================
+   LAPTOPS Y TABLETS GRANDES
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .nutricionista-container {
+        gap: 30px;
+    }
+
+    .nutricionista-contenido h2 {
+        font-size: clamp(26px, 3.5vw, 34px);
+    }
+
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 768px) {
+
+    .nutricionista-section {
+        padding: 45px 6%;
+    }
+
+    .nutricionista-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+        max-width: 550px;
+    }
+
+    .nutricionista-imagen {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        max-height: 400px;
+    }
+
+    .nutricionista-contenido h2 {
+        font-size: clamp(28px, 5vw, 36px);
+    }
+
+    .nutricionista-contenido > p {
+        font-size: 14px;
+    }
+
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .nutricionista-section {
+        padding: 35px 20px;
+    }
+
+    .nutricionista-container {
+        gap: 24px;
+    }
+
+    .nutricionista-imagen {
+        aspect-ratio: 1 / 1;
+        max-height: none;
+        border-radius: 15px;
+    }
+
+    .nutricionista-contenido h2 {
+        font-size: clamp(25px, 7vw, 30px);
+        margin-bottom: 14px;
+    }
+
+    .nutricionista-contenido > p {
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+    .nutricionista-mensaje {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .nutricionista-mensaje p {
+        font-size: 12px;
+    }
+
+}
+
+/* =====================================
+   CELULARES PEQUEÑOS
+===================================== */
+
+@media (max-width: 350px) {
+
+    .nutricionista-section {
+        padding: 30px 15px;
+    }
+
+    .nutricionista-contenido h2 {
+        font-size: 24px;
+    }
+
+    .nutricionista-contenido > p {
+        font-size: 12px;
+    }
+
+}
+
+/* =====================================
+   SECCIÓN APP ERA
+===================================== */
+
+.app-era-section {
+    width: 100%;
+    background-color: #193e30;
+
+    padding: clamp(50px, 7vw, 90px)
+             clamp(20px, 8vw, 120px);
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+/* =====================================
+   CONTENEDOR PRINCIPAL
+===================================== */
+
+.app-era-container {
+    width: 100%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.15fr)
+        minmax(0, 0.85fr);
+
+    align-items: center;
+
+    gap: clamp(30px, 6vw, 90px);
+}
+
+
+/* =====================================
+   CONTENIDO IZQUIERDO
+===================================== */
+
+.app-era-content {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* ETIQUETA */
+
+.app-era-badge {
+    display: inline-block;
+
+    background-color: #a4d900;
+    color: #193e30;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    padding: 6px 15px;
+
+    border-radius: 30px;
+
+    margin-bottom: 18px;
+}
+
+
+/* TITULO */
+
+.app-era-content h2 {
+    font-family: Georgia, serif;
+
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 400;
+
+    line-height: 1.1;
+
+    color: #ffffff;
+
+    margin: 0 0 18px;
+}
+
+
+/* TEXTO DESTACADO */
+
+.app-era-content h2 em {
+    color: #a4d900;
+    font-weight: 400;
+}
+
+
+/* DESCRIPCION */
+
+.app-era-description {
+    font-size: clamp(13px, 1.2vw, 15px);
+
+    line-height: 1.7;
+
+    color: #d0ddd5;
+
+    max-width: 500px;
+
+    margin: 0 0 25px;
+}
+
+
+/* =====================================
+   LISTA DE BENEFICIOS
+===================================== */
+
+.app-era-benefits {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+.app-era-benefit {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+/* ICONOS */
+
+.benefit-icon {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #285441;
+
+    color: #a4d900;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+}
+
+
+/* TEXTO BENEFICIOS */
+
+.app-era-benefit p {
+    color: #ffffff;
+
+    font-size: clamp(12px, 1.1vw, 14px);
+
+    line-height: 1.5;
+
+    margin: 0;
+}
+
+
+/* =====================================
+   IMAGEN APP ERA
+===================================== */
+
+.app-era-visual {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+.app-era-imagen {
+    width: 100%;
+
+    max-width: 480px;
+
+    aspect-ratio: 1 / 1;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+}
+
+
+.app-era-imagen img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =====================================
+   PANTALLAS GRANDES
+===================================== */
+
+@media (min-width: 1600px) {
+
+    .app-era-container {
+        max-width: 1400px;
+    }
+
+    .app-era-imagen {
+        max-width: 520px;
+    }
+
+}
+
+
+/* =====================================
+   LAPTOPS
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .app-era-section {
+        padding: 65px 6%;
+    }
+
+    .app-era-container {
+        gap: 35px;
+    }
+
+    .app-era-content h2 {
+        font-size: clamp(30px, 4vw, 40px);
+    }
+
+    .app-era-imagen {
+        max-width: 400px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 768px) {
+
+    .app-era-section {
+        padding: 55px 7%;
+    }
+
+    .app-era-container {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+    .app-era-content {
+        max-width: 550px;
+
+        margin: 0 auto;
+    }
+
+    .app-era-content h2 {
+        font-size: clamp(34px, 6vw, 43px);
+    }
+
+    .app-era-visual {
+        width: 100%;
+    }
+
+    .app-era-imagen {
+        max-width: 550px;
+
+        aspect-ratio: 4 / 3;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .app-era-section {
+        padding: 45px 22px;
+    }
+
+    .app-era-container {
+        gap: 32px;
+    }
+
+    .app-era-content h2 {
+        font-size: clamp(30px, 8vw, 37px);
+    }
+
+    .app-era-description {
+        font-size: 13px;
+    }
+
+    .app-era-benefit {
+        align-items: flex-start;
+    }
+
+    .app-era-benefit p {
+        font-size: 12px;
+    }
+
+    .app-era-imagen {
+        width: 100%;
+
+        aspect-ratio: 4 / 3;
+
+        border-radius: 14px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES PEQUEÑOS
+===================================== */
+
+@media (max-width: 350px) {
+
+    .app-era-section {
+        padding: 35px 16px;
+    }
+
+    .app-era-container {
+        gap: 28px;
+    }
+
+    .app-era-content h2 {
+        font-size: 29px;
+    }
+
+    .app-era-description {
+        font-size: 12px;
+    }
+
+    .app-era-benefit p {
+        font-size: 11px;
+    }
+
+    .benefit-icon {
+        width: 30px;
+        height: 30px;
+    }
+
+}
+
+
