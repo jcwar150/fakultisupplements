@@ -231,20 +231,33 @@
 
 /* IMAGEN DE BENEFICIOS */
 
-.catalogo-img-hover {
+/* IMAGEN HOVER - LLENAR TODO EL CONTENEDOR */
 
-    opacity: 0;
-    z-index: 1;
+.catalogo-img-hover {
+    position: absolute;
+    inset: 0;
 
     width: 100% !important;
     height: 100% !important;
 
-    object-fit: contain;
+    object-fit: cover !important;
+    object-position: center;
 
-    padding: 5px !important;
+    padding: 0 !important;
+    margin: 0;
+
+    opacity: 0;
+    z-index: 1;
 
     transform: scale(1);
+    transition: opacity .4s ease, transform .4s ease;
+}
 
+/* APARECE AL PASAR EL CURSOR */
+
+.catalogo-imagen:hover .catalogo-img-hover {
+    opacity: 1;
+    transform: scale(1);
 }
 
 /* EFECTO HOVER */
@@ -258,7 +271,6 @@
 .catalogo-imagen:hover .catalogo-img-hover {
 
     opacity: 1;
-    transform: scale(1.07);
 
 }
 

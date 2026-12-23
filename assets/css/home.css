@@ -259,7 +259,6 @@
 .producto-imagen {
     position: relative;
     width: 100%;
-    height: auto;
     aspect-ratio: 1 / 1;
     background: #F5F5F0;
     border-radius: 24px;
@@ -272,9 +271,12 @@
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: fill;
+    object-fit: contain;
+    object-position: center;
     padding: 0;
-    transition: opacity .4s ease, transform .4s ease;
+    margin: 0;
+    display: block;
+    transition: opacity .4s ease;
 }
 
 .img-principal {
@@ -285,7 +287,23 @@
 .img-hover {
     opacity: 0;
     z-index: 1;
-    transform: scale(1);
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: fill;
+    object-position: center;
+
+    padding: 0;
+    margin: 0;
+
+    transform: scaleY(1.12);
+    transition: opacity .4s ease, transform .4s ease;
+}
+
+.producto-imagen:hover .img-hover {
+    opacity: 1;
+    transform: scaleY(1.12);
 }
 
 .producto-imagen:hover .img-principal {
@@ -294,9 +312,7 @@
 
 .producto-imagen:hover .img-hover {
     opacity: 1;
-    transform: scale(1.07);
 }
-
 
 /* =====================================
    INFORMACIÓN DEL PRODUCTO
