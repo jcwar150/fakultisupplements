@@ -1,3 +1,4 @@
+
 /* =====================================
    TIPOGRAFÍA GENERAL ERA
 ===================================== */
@@ -6,10 +7,24 @@ body {
     font-family: 'Manrope', sans-serif;
 }
 
-body * {
-    font-family: inherit;
+/* Aplicar Manrope a todos los textos */
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6,
+body p,
+body span,
+body a,
+body button,
+body input,
+body textarea,
+body label,
+body strong,
+body em {
+    font-family: 'Manrope', sans-serif;
 }
-
 
 /* =====================================
    BANNER ERA
@@ -30,16 +45,12 @@ body * {
     object-position: center;
 }
 
-/* CONTENEDOR DEL BOTÓN */
-
 .banner-content {
     position: absolute;
     left: 6%;
     bottom: 30px;
     z-index: 2;
 }
-
-/* BOTÓN WHATSAPP */
 
 .btn-agendar {
     display: inline-flex;
@@ -65,7 +76,7 @@ body * {
     font-size: 21px;
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE BANNER */
 
 @media (max-width: 768px) {
 
@@ -90,39 +101,25 @@ body * {
 ===================================== */
 
 .era-bienvenida {
-
     width: 100%;
     background: #F5F6F0;
-
     padding: 65px 25px;
-
     box-sizing: border-box;
-
 }
 
 .era-bienvenida-container {
-
     max-width: 1120px;
     margin: 0 auto;
-
     display: grid;
-
     grid-template-columns: 1fr 1fr;
-
     align-items: center;
-
     gap: 55px;
-
 }
 
-
-/* =====================================
-   COLUMNA IZQUIERDA
-===================================== */
+/* COLUMNA IZQUIERDA */
 
 .era-presentacion h2 {
-    font-family: 'Manrope', sans-serif;
-    font-size: 36px;
+    font-size: 50px;
     font-weight: 400;
     color: #17251B;
     margin: 0 0 15px;
@@ -136,266 +133,160 @@ body * {
 }
 
 .era-descripcion {
-
-    font-size: 15px;
-
+    font-size: 16px;
     font-weight: 400;
-
     line-height: 1.65;
-
     color: #424842;
-
     margin: 0 0 13px;
-
 }
 
-
-/* =====================================
-   NOTA INFORMATIVA
-===================================== */
+/* NOTA INFORMATIVA */
 
 .era-nota {
-
     background: #FFFFFF;
-
     padding: 14px 16px;
-
     border-radius: 13px;
-
 }
 
 .era-nota p {
-
-    font-size: 13px;
-
+    font-size: 14px;
     line-height: 1.65;
-
     color: #38443C;
-
     margin: 0;
-
 }
 
 .era-nota strong {
-
     font-weight: 800;
-
 }
 
-
-/* =====================================
-   COLUMNA DERECHA
-===================================== */
+/* COLUMNA DERECHA */
 
 .era-pasos {
-
     display: flex;
-
     flex-direction: column;
-
     gap: 12px;
-
 }
 
-
-/* =====================================
-   TARJETAS
-===================================== */
+/* TARJETAS */
 
 .era-paso-card {
-
     display: flex;
-
     align-items: center;
-
-    gap: 14px;
-
+    gap: 15px;
     width: 100%;
-
     min-height: 76px;
-
     padding: 14px 17px;
-
     background: #FFFFFF;
-
     border-radius: 16px;
-
     box-sizing: border-box;
-
 }
 
-
-/* =====================================
-   ICONOS
-===================================== */
+/* ICONOS */
 
 .era-icono {
-
     width: 43px;
     height: 43px;
-
     min-width: 43px;
-
     border-radius: 50%;
-
     background: #193E2D;
-
     display: flex;
-
     align-items: center;
     justify-content: center;
-
     color: #A8D94E;
-
     font-size: 17px;
-
 }
 
-
-/* =====================================
-   TEXTO DE TARJETAS
-===================================== */
+/* TEXTO DE TARJETAS */
 
 .era-paso-texto h3 {
-
     font-size: 14px;
-
     font-weight: 800;
-
     color: #202820;
-
     margin: 0 0 3px;
-
 }
 
 .era-paso-texto p {
-
     font-size: 12px;
-
     line-height: 1.5;
-
     color: #737773;
-
     margin: 0;
-
 }
 
-
-/* =====================================
-   RESPONSIVE TABLETS
-===================================== */
+/* RESPONSIVE TABLETS */
 
 @media (max-width: 900px) {
 
     .era-bienvenida-container {
-
         gap: 30px;
-
     }
 
     .era-presentacion h2 {
-
         font-size: 30px;
-
     }
 
 }
 
-
-/* =====================================
-   RESPONSIVE CELULARES
-===================================== */
+/* RESPONSIVE CELULARES */
 
 @media (max-width: 650px) {
 
     .era-bienvenida {
-
         padding: 40px 20px;
-
     }
 
     .era-bienvenida-container {
-
         grid-template-columns: 1fr;
-
         gap: 28px;
-
     }
 
     .era-presentacion h2 {
-
         font-size: 31px;
-
     }
 
     .era-descripcion {
-
         font-size: 14px;
-
     }
 
     .era-nota {
-
         padding: 13px 15px;
-
     }
 
     .era-pasos {
-
         gap: 12px;
-
     }
 
     .era-paso-card {
-
         min-height: 80px;
-
         padding: 13px;
-
         gap: 13px;
-
     }
 
     .era-icono {
-
         width: 42px;
         height: 42px;
-
         min-width: 42px;
-
     }
 
     .era-paso-texto h3 {
-
         font-size: 14px;
-
     }
 
     .era-paso-texto p {
-
         font-size: 12px;
-
     }
 
 }
 
-
-/* =====================================
-   CELULARES PEQUEÑOS
-===================================== */
+/* CELULARES PEQUEÑOS */
 
 @media (max-width: 380px) {
 
     .era-bienvenida {
-
         padding: 35px 15px;
-
     }
 
     .era-presentacion h2 {
-
         font-size: 27px;
-
     }
 
 }
@@ -405,231 +296,145 @@ body * {
 ===================================== */
 
 .era-revision {
-
     width: 100%;
     background: #FFFFFF;
     padding: 55px 25px 65px;
     box-sizing: border-box;
-
 }
 
 .era-revision-container {
-
     max-width: 1120px;
     margin: 0 auto;
-
 }
 
-
-/* =====================================
-   ENCABEZADO
-===================================== */
+/* ENCABEZADO */
 
 .era-revision-header {
-
     max-width: 550px;
     margin-bottom: 30px;
-
 }
 
 .era-revision-header h2 {
-    font-family: 'Manrope', sans-serif;
-    font-size: 36px;
-    font-weight: 400;
+    font-size: 40px;
+    font-weight: 500;
     color: #17251B;
     margin: 0 0 10px;
     line-height: 1.2;
 }
 
 .era-revision-header p {
-
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.6;
     color: #555A55;
-
     margin: 0;
-
 }
 
-
-/* =====================================
-   GRID DE TARJETAS
-===================================== */
+/* GRID DE TARJETAS */
 
 .era-revision-grid {
-
     display: grid;
-
     grid-template-columns: repeat(4, 1fr);
-
     gap: 15px;
-
 }
 
-
-/* =====================================
-   TARJETAS
-===================================== */
+/* TARJETAS */
 
 .era-revision-card {
-
     background: #F5F6F0;
-
     border-radius: 17px;
-
     padding: 20px;
-
     min-height: 155px;
-
     box-sizing: border-box;
-
 }
 
-
-/* =====================================
-   IMÁGENES
-===================================== */
+/* IMÁGENES */
 
 .era-revision-imagen {
-
     width: 37px;
     height: 37px;
-
     border-radius: 11px;
-
     background: #A8D900;
-
     display: flex;
-
     align-items: center;
     justify-content: center;
-
     margin-bottom: 12px;
-
     overflow: hidden;
-
 }
 
 .era-revision-imagen img {
-
     width: 100%;
     height: 100%;
-
     object-fit: contain;
-
     padding: 7px;
-
     box-sizing: border-box;
-
 }
 
-
-/* =====================================
-   TEXTOS
-===================================== */
+/* TEXTOS */
 
 .era-revision-card h3 {
-
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 800;
-
     line-height: 1.3;
-
     color: #202820;
-
     margin: 0 0 9px;
-
 }
 
 .era-revision-card p {
-
-    font-size: 12px;
-
+    font-size: 13px;
     line-height: 1.55;
-
     color: #666B66;
-
     margin: 0;
-
 }
 
-
-/* =====================================
-   TABLETS
-===================================== */
+/* TABLETS */
 
 @media (max-width: 900px) {
 
     .era-revision-grid {
-
         grid-template-columns: repeat(2, 1fr);
-
         gap: 15px;
-
     }
 
 }
 
-
-/* =====================================
-   CELULARES
-===================================== */
+/* CELULARES */
 
 @media (max-width: 600px) {
 
     .era-revision {
-
         padding: 40px 20px 50px;
-
     }
 
     .era-revision-header {
-
         margin-bottom: 25px;
-
     }
 
     .era-revision-header h2 {
-
         font-size: 29px;
-
     }
 
     .era-revision-header p {
-
         font-size: 13px;
-
     }
 
     .era-revision-grid {
-
         grid-template-columns: 1fr;
-
         gap: 12px;
-
     }
 
     .era-revision-card {
-
         min-height: auto;
-
         padding: 18px;
-
     }
 
 }
 
-
-/* =====================================
-   CELULARES PEQUEÑOS
-===================================== */
+/* CELULARES PEQUEÑOS */
 
 @media (max-width: 380px) {
 
     .era-revision-header h2 {
-
         font-size: 26px;
-
     }
 
 }
@@ -649,48 +454,32 @@ body * {
     width: 100%;
     max-width: 1250px;
     margin: 0 auto;
-
     display: grid;
     grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-
     align-items: center;
     gap: clamp(25px, 4vw, 55px);
 }
 
-/* =====================================
-   IMAGEN
-===================================== */
-
-/* =====================================
-   IMAGEN NUTRICIONISTA
-===================================== */
+/* IMAGEN NUTRICIONISTA */
 
 .nutricionista-imagen {
     width: 100%;
     aspect-ratio: 1 / 1;
-
     max-height: 450px;
-
     background-color: #e7e9df;
-
     border-radius: clamp(12px, 2vw, 22px);
-
     overflow: hidden;
 }
 
 .nutricionista-imagen img {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
     object-position: center;
-
     display: block;
 }
 
-/* =====================================
-   CONTENIDO
-===================================== */
+/* CONTENIDO */
 
 .nutricionista-contenido {
     width: 100%;
@@ -698,51 +487,34 @@ body * {
 }
 
 .nutricionista-contenido h2 {
-    font-family: Georgia, serif;
-
     font-size: clamp(27px, 3.2vw, 42px);
     font-weight: 400;
-
     line-height: 1.12;
-
     color: #171717;
-
     margin: 0 0 20px;
 }
 
 .nutricionista-contenido > p {
     font-size: clamp(13px, 1.1vw, 15px);
-
     line-height: 1.7;
-
     color: #555;
-
     margin: 0 0 20px;
 }
 
-/* =====================================
-   MENSAJE DESTACADO
-===================================== */
+/* MENSAJE DESTACADO */
 
 .nutricionista-mensaje {
     width: 100%;
-
     box-sizing: border-box;
-
     background-color: #ffffff;
-
     padding: clamp(13px, 1.5vw, 20px);
-
     border-radius: 15px;
 }
 
 .nutricionista-mensaje p {
     font-size: clamp(12px, 1vw, 14px);
-
     line-height: 1.6;
-
     color: #444;
-
     margin: 0;
 }
 
@@ -751,9 +523,7 @@ body * {
     font-weight: 700;
 }
 
-/* =====================================
-   PANTALLAS GRANDES
-===================================== */
+/* PANTALLAS GRANDES */
 
 @media (min-width: 1600px) {
 
@@ -763,9 +533,7 @@ body * {
 
 }
 
-/* =====================================
-   LAPTOPS Y TABLETS GRANDES
-===================================== */
+/* LAPTOPS Y TABLETS GRANDES */
 
 @media (max-width: 1024px) {
 
@@ -779,9 +547,7 @@ body * {
 
 }
 
-/* =====================================
-   TABLETS
-===================================== */
+/* TABLETS */
 
 @media (max-width: 768px) {
 
@@ -792,7 +558,6 @@ body * {
     .nutricionista-container {
         grid-template-columns: 1fr;
         gap: 30px;
-
         max-width: 550px;
     }
 
@@ -812,9 +577,7 @@ body * {
 
 }
 
-/* =====================================
-   CELULARES
-===================================== */
+/* CELULARES */
 
 @media (max-width: 480px) {
 
@@ -853,9 +616,7 @@ body * {
 
 }
 
-/* =====================================
-   CELULARES PEQUEÑOS
-===================================== */
+/* CELULARES PEQUEÑOS */
 
 @media (max-width: 350px) {
 
@@ -880,205 +641,150 @@ body * {
 .app-era-section {
     width: 100%;
     background-color: #193e30;
-
-    padding: clamp(50px, 7vw, 90px)
-             clamp(20px, 8vw, 120px);
-
+    padding: clamp(50px, 7vw, 90px) clamp(20px, 8vw, 120px);
     box-sizing: border-box;
     overflow: hidden;
 }
 
-
-/* =====================================
-   CONTENEDOR PRINCIPAL
-===================================== */
+/* CONTENEDOR PRINCIPAL */
 
 .app-era-container {
     width: 100%;
     max-width: 1250px;
-
     margin: 0 auto;
-
     display: grid;
-
-    grid-template-columns:
-        minmax(0, 1.15fr)
-        minmax(0, 0.85fr);
-
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     align-items: center;
-
     gap: clamp(30px, 6vw, 90px);
 }
 
-
-/* =====================================
-   CONTENIDO IZQUIERDO
-===================================== */
+/* CONTENIDO IZQUIERDO */
 
 .app-era-content {
     width: 100%;
     min-width: 0;
 }
 
-
 /* ETIQUETA */
 
 .app-era-badge {
     display: inline-block;
-
     background-color: #a4d900;
     color: #193e30;
-
     font-size: 12px;
     font-weight: 700;
-
     padding: 6px 15px;
-
     border-radius: 30px;
-
     margin-bottom: 18px;
 }
 
-
-/* TITULO */
+/* TÍTULO */
 
 .app-era-content h2 {
-    font-family: Georgia, serif;
-
     font-size: clamp(32px, 4vw, 48px);
     font-weight: 400;
-
     line-height: 1.1;
-
     color: #ffffff;
-
     margin: 0 0 18px;
 }
-
 
 /* TEXTO DESTACADO */
 
 .app-era-content h2 em {
     color: #a4d900;
     font-weight: 400;
+    font-style: normal;
 }
 
-
-/* DESCRIPCION */
+/* DESCRIPCIÓN */
 
 .app-era-description {
     font-size: clamp(13px, 1.2vw, 15px);
-
     line-height: 1.7;
-
     color: #d0ddd5;
-
     max-width: 500px;
-
     margin: 0 0 25px;
 }
 
-
-/* =====================================
-   LISTA DE BENEFICIOS
-===================================== */
+/* LISTA DE BENEFICIOS */
 
 .app-era-benefits {
     display: flex;
-
     flex-direction: column;
-
     gap: 12px;
 }
-
 
 .app-era-benefit {
     display: flex;
-
     align-items: center;
-
     gap: 12px;
 }
-
 
 /* ICONOS */
 
 .benefit-icon {
     width: 34px;
     height: 34px;
-
     flex-shrink: 0;
-
     display: flex;
-
     align-items: center;
     justify-content: center;
-
     background-color: #285441;
-
     color: #a4d900;
-
     border-radius: 10px;
-
     font-size: 14px;
 }
 
+/* CONSERVAR TIPOGRAFÍA DE FONT AWESOME */
+
+.benefit-icon i {
+    font-family: "Font Awesome 6 Free" !important;
+}
+
+.benefit-icon .fa-solid {
+    font-weight: 900;
+}
+
+.benefit-icon .fa-regular {
+    font-weight: 400;
+}
 
 /* TEXTO BENEFICIOS */
 
 .app-era-benefit p {
     color: #ffffff;
-
     font-size: clamp(12px, 1.1vw, 14px);
-
     line-height: 1.5;
-
     margin: 0;
 }
 
-
-/* =====================================
-   IMAGEN APP ERA
-===================================== */
+/* IMAGEN APP ERA */
 
 .app-era-visual {
     width: 100%;
     min-width: 0;
-
     display: flex;
-
     justify-content: center;
     align-items: center;
 }
 
-
 .app-era-imagen {
     width: 100%;
-
     max-width: 480px;
-
     aspect-ratio: 1 / 1;
-
     border-radius: 18px;
-
     overflow: hidden;
 }
-
 
 .app-era-imagen img {
     width: 100%;
     height: 100%;
-
     display: block;
-
     object-fit: cover;
     object-position: center;
 }
 
-
-/* =====================================
-   PANTALLAS GRANDES
-===================================== */
+/* PANTALLAS GRANDES */
 
 @media (min-width: 1600px) {
 
@@ -1092,10 +798,7 @@ body * {
 
 }
 
-
-/* =====================================
-   LAPTOPS
-===================================== */
+/* LAPTOPS */
 
 @media (max-width: 1024px) {
 
@@ -1117,10 +820,7 @@ body * {
 
 }
 
-
-/* =====================================
-   TABLETS
-===================================== */
+/* TABLETS */
 
 @media (max-width: 768px) {
 
@@ -1130,13 +830,11 @@ body * {
 
     .app-era-container {
         grid-template-columns: 1fr;
-
         gap: 40px;
     }
 
     .app-era-content {
         max-width: 550px;
-
         margin: 0 auto;
     }
 
@@ -1150,16 +848,12 @@ body * {
 
     .app-era-imagen {
         max-width: 550px;
-
         aspect-ratio: 4 / 3;
     }
 
 }
 
-
-/* =====================================
-   CELULARES
-===================================== */
+/* CELULARES */
 
 @media (max-width: 480px) {
 
@@ -1189,18 +883,13 @@ body * {
 
     .app-era-imagen {
         width: 100%;
-
         aspect-ratio: 4 / 3;
-
         border-radius: 14px;
     }
 
 }
 
-
-/* =====================================
-   CELULARES PEQUEÑOS
-===================================== */
+/* CELULARES PEQUEÑOS */
 
 @media (max-width: 350px) {
 
@@ -1231,4 +920,351 @@ body * {
 
 }
 
+/* =====================================
+   SECCIÓN CÓMO EMPEZAR
+===================================== */
+
+.era-como-empezar {
+    width: 100%;
+    background-color: #FFFFFF;
+    padding: 55px 25px 65px;
+    box-sizing: border-box;
+}
+
+.era-como-empezar-container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* ENCABEZADO */
+
+.era-como-empezar-header {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.era-como-empezar-header h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 500;
+    color: #17251B;
+    line-height: 1.2;
+    margin: 0 0 10px;
+}
+
+.era-como-empezar-header p {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    color: #555A55;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* GRID */
+
+.era-pasos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* TARJETAS */
+
+.era-paso {
+    background-color: #F5F6F0;
+    border-radius: 17px;
+    padding: 20px;
+    min-height: 165px;
+    box-sizing: border-box;
+}
+
+/* NÚMEROS */
+
+.era-paso-numero {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #193E30;
+    color: #A8D900;
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+/* TEXTOS */
+
+.era-paso h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    color: #202820;
+    line-height: 1.3;
+    margin: 0 0 8px;
+}
+
+.era-paso p {
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #666B66;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .era-pasos-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .era-como-empezar {
+        padding: 40px 20px 45px;
+    }
+
+    .era-como-empezar-header {
+        margin-bottom: 28px;
+    }
+
+    .era-como-empezar-header h2 {
+        font-size: 28px;
+    }
+
+    .era-como-empezar-header p {
+        font-size: 13px;
+    }
+
+    .era-pasos-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .era-paso {
+        min-height: auto;
+        padding: 18px;
+    }
+
+}
+
+/* =====================================
+   CELULARES PEQUEÑOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .era-como-empezar {
+        padding: 35px 15px;
+    }
+
+    .era-como-empezar-header h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* =====================================
+   SECCIÓN FINAL CONTACTO ERA
+===================================== */
+
+.era-contacto-final {
+    width: 100%;
+    background-color: #F5F5F0;
+    padding: 75px 25px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.era-contacto-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* =====================================
+   TÍTULO
+===================================== */
+
+.era-contacto-final h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px, 4.5vw, 48px);
+    font-weight: 600;
+    line-height: 1.2;
+    color: #193E30;
+    margin: 0 0 18px;
+}
+
+.era-contacto-final h2 span {
+    color: #a4d900;
+    font-weight: 700;
+}
+
+/* =====================================
+   DESCRIPCIÓN
+===================================== */
+
+.era-contacto-descripcion {
+    max-width: 570px;
+    margin: 0 auto 25px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+
+    color: #555A55;
+}
+
+/* =====================================
+   BOTÓN WHATSAPP
+===================================== */
+
+.era-contacto-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+
+    padding: 15px 30px;
+
+    background-color: #193E30;
+    color: #FFFFFF;
+
+    border-radius: 50px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.era-contacto-boton i {
+    font-size: 19px;
+}
+
+.era-contacto-boton:hover {
+    background-color: #668B45;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(25, 62, 48, 0.15);
+}
+
+/* =====================================
+   INFORMACIÓN INFERIOR
+===================================== */
+
+.era-contacto-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 22px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+
+    color: #777D75;
+}
+
+.era-contacto-separador {
+    color: #668B45;
+    font-weight: 800;
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 768px) {
+
+    .era-contacto-final {
+        padding: 60px 25px;
+    }
+
+    .era-contacto-final h2 {
+        font-size: 36px;
+    }
+
+    .era-contacto-descripcion {
+        font-size: 14px;
+        max-width: 500px;
+    }
+
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .era-contacto-final {
+        padding: 50px 22px;
+    }
+
+    .era-contacto-final h2 {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .era-contacto-descripcion {
+        font-size: 13px;
+        line-height: 1.65;
+        margin-bottom: 22px;
+    }
+
+    .era-contacto-boton {
+        width: 100%;
+        max-width: 300px;
+        box-sizing: border-box;
+        padding: 14px 18px;
+        font-size: 13px;
+    }
+
+    .era-contacto-info {
+        font-size: 10px;
+        gap: 7px;
+    }
+
+}
+
+/* =====================================
+   CELULARES PEQUEÑOS
+===================================== */
+
+@media (max-width: 350px) {
+
+    .era-contacto-final {
+        padding: 40px 16px;
+    }
+
+    .era-contacto-final h2 {
+        font-size: 27px;
+    }
+
+    .era-contacto-descripcion {
+        font-size: 12px;
+    }
+
+}
 
