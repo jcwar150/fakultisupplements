@@ -1,642 +1,470 @@
 /* =====================================
-   HERO SLIDER
+   SLIDER RESPONSIVE - ANCHO COMPLETO
 ===================================== */
 
 .hero-slider {
-
-    width: 100%;
-
-    background: #F5F5F0;
+    display: block;
+    position: relative;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    box-sizing: border-box;
 }
 
 .slider {
-
     position: relative;
-
-    width: 100%;
-
-    height: 500px;
-
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 5000 / 1920;
+    margin: 0 !important;
+    padding: 0 !important;
     overflow: hidden;
 }
 
+/* IMÁGENES DEL SLIDER */
+
 .slide {
-
     position: absolute;
-
     inset: 0;
-
+    width: 100%;
+    height: 100%;
     opacity: 0;
-
-    transition: opacity .5s ease;
+    visibility: hidden;
+    transition: opacity 0.5s ease;
+    z-index: 1;
 }
 
 .slide.active {
-
     opacity: 1;
-
+    visibility: visible;
     z-index: 2;
 }
 
 .slide img {
-
+    display: block;
     width: 100%;
-
     height: 100%;
-
-    object-fit: cover;
+    object-fit: fill;
 }
 
+/* =====================================
+   PUNTOS INDICADORES
+===================================== */
+
 .slider-dots {
-
     position: absolute;
-
-    bottom: 30px;
-
-    left: 40px;
-
+    bottom: 5%;
+    left: 3%;
     display: flex;
-
     gap: 12px;
-
     z-index: 10;
 }
 
 .dot {
-
     width: 12px;
-
     height: 12px;
-
     border-radius: 50%;
-
-    background: rgba(255,255,255,.5);
-
+    background: rgba(255, 255, 255, .5);
     cursor: pointer;
 }
 
 .dot.active {
-
     background: #FFFFFF;
 }
 
+/* =====================================
+   CONTROLES DEL SLIDER
+===================================== */
+
 .slider-controls {
-
     position: absolute;
-
-    bottom: 20px;
-
-    right: 40px;
-
+    bottom: 4%;
+    right: 3%;
     display: flex;
-
     gap: 10px;
-
     z-index: 10;
 }
 
 .slider-controls button {
-
-    width: 50px;
-
-    height: 50px;
-
+    width: clamp(30px, 3.5vw, 50px);
+    height: clamp(30px, 3.5vw, 50px);
     border: none;
-
     border-radius: 50%;
-
-    background: rgba(255,255,255,.9);
-
+    background: rgba(255, 255, 255, .9);
     cursor: pointer;
-
-    font-size: 20px;
-
+    font-size: clamp(12px, 1.4vw, 20px);
     color: #203D30;
-
     transition: .3s;
 }
 
 .slider-controls button:hover {
-
     background: #203D30;
-
     color: white;
 }
-
 /* =====================================
    OBJETIVOS
 ===================================== */
 
 .objetivos {
-
     background: #F5F5F0;
-
-    padding: 90px 0;
+    padding: clamp(40px, 6vw, 90px) 0;
 }
 
 .objetivos-header {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: flex-end;
-
-    margin-bottom: 60px;
+    gap: 25px;
+    margin-bottom: clamp(25px, 4vw, 60px);
+    flex-wrap: wrap;
 }
 
 .objetivos-subtitle {
-
     display: block;
-
     margin-bottom: 12px;
-
     color: #203D30;
-
     font-size: 15px;
-
     font-weight: 700;
 }
 
 .objetivos-title h2 {
-
-    font-size: 3.2rem;
-
+    font-size: clamp(1.7rem, 3.5vw, 3.2rem);
     font-weight: 800;
-
     color: #171717;
-
     line-height: 1.1;
 }
 
 .objetivos-link {
-
     color: #203D30;
-
     font-weight: 700;
-
     border-bottom: 2px solid #A8D500;
-
     padding-bottom: 4px;
 }
 
 .objetivos-grid {
-
     display: grid;
-
-    grid-template-columns: repeat(7, 1fr);
-
-    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr));
+    gap: clamp(15px, 2vw, 30px);
 }
 
 .objetivo-card {
-
     text-align: center;
-
     color: inherit;
+    min-width: 0;
 }
 
 .objetivo-circle {
-
-    width: 120px;
-
-    height: 120px;
-
+    width: clamp(75px, 9vw, 130px);
+    height: clamp(75px, 9vw, 130px);
     border-radius: 50%;
-
     background: #EFEDE8;
-
-    margin: 0 auto 24px auto;
-
+    margin: 0 auto clamp(12px, 2vw, 24px);
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     font-size: 42px;
-
     color: #203D30;
-
     transition: .3s;
+    overflow: hidden;
+}
+
+.objetivo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
 }
 
 .objetivo-card h3 {
-
-    font-size: 1.1rem;
-
+    font-size: clamp(.85rem, 1.2vw, 1.1rem);
     margin-bottom: 8px;
-
     color: #171717;
-
     font-weight: 700;
 }
 
 .objetivo-card p {
-
     color: #777777;
-
-    font-size: .95rem;
-
+    font-size: clamp(.75rem, 1vw, .95rem);
     line-height: 1.4;
 }
 
 .objetivo-card:hover .objetivo-circle {
-
     background: #203D30;
-
     color: white;
-
     transform: translateY(-8px);
 }
+
 
 /* =====================================
    PRODUCTOS DESTACADOS
 ===================================== */
 
 .destacados {
-
     background: #FFFFFF;
-
-    padding: 90px 0;
+    padding: clamp(40px, 6vw, 90px) 0;
 }
 
 .destacados-header {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: flex-end;
-    margin-bottom: 50px;
+    gap: 25px;
+    margin-bottom: clamp(25px, 3.5vw, 50px);
+    flex-wrap: wrap;
 }
 
 .destacados-subtitle {
-
     display: block;
-
     margin-bottom: 12px;
-
     color: #203D30;
-
     font-weight: 700;
 }
 
 .destacados-header h2 {
-
-    font-size: 3rem;
-
+    font-size: clamp(1.7rem, 3.2vw, 3rem);
     font-weight: 800;
-
     color: #171717;
 }
 
 .destacados-link {
-
     color: #203D30;
-
     font-weight: 700;
-
     border-bottom: 2px solid #A8D500;
-
     padding-bottom: 4px;
 }
 
 .destacados-grid {
-
     display: grid;
-
-    grid-template-columns: repeat(4, 1fr);
-
-    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: clamp(15px, 2vw, 30px);
 }
 
 .producto-card {
-
     transition: .3s;
+    min-width: 0;
 }
 
 .producto-card:hover {
-
     transform: translateY(-8px);
 }
 
-/* =====================================
-   IMAGENES PRODUCTOS
-===================================== */
 
 /* =====================================
    IMÁGENES DE PRODUCTOS
 ===================================== */
 
 .producto-imagen {
-
     position: relative;
     width: 100%;
-    height: 250px;
+    height: auto;
+    aspect-ratio: 1 / 1;
     background: #F5F5F0;
     border-radius: 24px;
     overflow: hidden;
-
 }
 
 .img-principal,
 .img-hover {
-
     position: absolute;
-    top: 0;
-    left: 0;
-
+    inset: 0;
     width: 100%;
     height: 100%;
-
-    object-fit: contain;
-
-    padding: 20px;
-
+    object-fit: fill;
+    padding: 0;
     transition: opacity .4s ease, transform .4s ease;
-
 }
-
-/* IMAGEN PRINCIPAL */
 
 .img-principal {
-
     opacity: 1;
     z-index: 2;
-
 }
-
-/* IMAGEN DE BENEFICIOS */
 
 .img-hover {
-
     opacity: 0;
     z-index: 1;
-
-    padding: 5px;
-
     transform: scale(1);
-
 }
 
-/* EFECTO HOVER */
-
 .producto-imagen:hover .img-principal {
-
     opacity: 0;
-
 }
 
 .producto-imagen:hover .img-hover {
-
     opacity: 1;
     transform: scale(1.07);
-
 }
+
 
 /* =====================================
    INFORMACIÓN DEL PRODUCTO
 ===================================== */
 
 .producto-categoria {
-
     display: block;
     margin-top: 15px;
     color: #203D30;
     font-size: .85rem;
-
 }
 
 .producto-info h3 {
-
     margin-top: 10px;
-    font-size: 1.25rem;
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
     color: #171717;
-
 }
 
 .producto-info p {
-
     margin-top: 10px;
     color: #777777;
     line-height: 1.5;
-
+    font-size: clamp(.8rem, 1vw, 1rem);
 }
+
 
 /* =====================================
    BARRA BENEFICIOS
 ===================================== */
 
 .beneficios-bar {
-
     background: #FFFFFF;
-
     border-top: 1px solid #E7E7E0;
-
     border-bottom: 1px solid #E7E7E0;
 }
 
 .beneficios-grid {
-
     display: grid;
-
-    grid-template-columns: repeat(4, 1fr);
-
-    gap: 30px;
-
-    padding: 35px 0;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: clamp(15px, 2vw, 30px);
+    padding: clamp(20px, 3vw, 35px) 0;
 }
 
 .beneficio-item {
-
     display: flex;
-
     align-items: center;
-
     gap: 15px;
+    min-width: 0;
 }
 
 .beneficio-icon {
-
     font-size: 28px;
-
     color: #203D30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.beneficio-icon img {
+    width: clamp(28px, 3vw, 40px);
+    height: clamp(28px, 3vw, 40px);
+    object-fit: fill;
 }
 
 .beneficio-item h4 {
-
-    font-size: 1rem;
-
+    font-size: clamp(.85rem, 1.1vw, 1rem);
     font-weight: 700;
-
     color: #171717;
-
     margin-bottom: 4px;
 }
 
 .beneficio-item p {
-
-    font-size: .9rem;
-
+    font-size: clamp(.75rem, 1vw, .9rem);
     color: #777777;
 }
 
-.beneficio-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
 
-.beneficio-icon img {
-    width: 40px;
-    height: 40px;
-    object-fit: contain;
-}
-
-/* =========*===========================
-   CIE*CIA
-==============================*====== */
+/* =====================================
+   BANNER CIENCIA
+===================================== */
 
 .ciencia {
-
     width: 100%;
-
     padding: 0;
 }
 
 .ciencia-banner {
-
     width: 100%;
-
     overflow: hidden;
 }
 
 .ciencia-banner img {
-
     width: 100%;
-
-    height: 400px;
-
-    object-fit: cover;
-
+    height: auto;
     display: block;
+    object-fit: fill;
 }
 
+
 /* =====================================
-   PUNTOS DE VENTA
+   PUNTOS DE VENTA - ORIGINAL
 ===================================== */
 
 .puntos-venta {
-
     background: #F5F5F0;
-
     padding: 100px 0;
 }
 
 .puntos-subtitle {
-
     display: block;
-
     margin-bottom: 15px;
-
     color: #203D30;
-
     font-size: 20px;
-
     font-weight: 700;
 }
 
 .puntos-venta h2 {
-
     font-size: 3rem;
-
     font-weight: 700;
-
     color: #171717;
-
     margin-bottom: 20px;
-
     line-height: 1.1;
 }
 
 .puntos-description {
-
     font-size: 1.2rem;
-
     color: #777777;
-
     margin-bottom: 50px;
 }
 
-/* GRID DE 6 PUNTOS DE VENTA */
-
 .puntos-grid {
-
     display: grid;
-
-    grid-template-columns: repeat(3, 1fr);
-
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
-/* TARJETAS */
-
 .punto-card {
-
     height: 160px;
-
     background: white;
-
     border-radius: 24px;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
     padding: 25px;
-
     transition: .3s;
+    min-width: 0;
 }
 
 .punto-card:hover {
-
     transform: translateY(-6px);
-
     box-shadow: 0 10px 30px rgba(0,0,0,.08);
 }
 
-/* LOGOS */
-
 .punto-card img {
-
     max-width: 100%;
-
     max-height: 180px;
-
     width: auto;
-
     height: auto;
-
     object-fit: contain;
 }
 
-/* =====================================
-   RESPONSIVE - PÁGINA PRINCIPAL
-===================================== */
-
 
 /* =====================================
-   PANTALLAS GRANDES
+   RESPONSIVE - PANTALLAS GRANDES
 ===================================== */
 
 @media (min-width: 1400px) {
-
-    .slider {
-        height: 550px;
-    }
 
     .objetivos-grid {
         gap: 30px;
@@ -645,14 +473,6 @@
     .objetivo-circle {
         width: 130px;
         height: 130px;
-    }
-
-    .producto-imagen {
-        height: 280px;
-    }
-
-    .ciencia-banner img {
-        height: 450px;
     }
 
 }
@@ -664,14 +484,6 @@
 
 @media (max-width: 1200px) {
 
-    /* SLIDER */
-
-    .slider {
-        height: 430px;
-    }
-
-    /* OBJETIVOS */
-
     .objetivos {
         padding: 75px 0;
     }
@@ -680,29 +492,13 @@
         margin-bottom: 45px;
     }
 
-    .objetivos-title h2 {
-        font-size: 2.8rem;
-    }
-
     .objetivos-grid {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         gap: 30px 20px;
     }
 
-    .objetivo-circle {
-        width: 110px;
-        height: 110px;
-        font-size: 38px;
-    }
-
-    /* PRODUCTOS */
-
     .destacados {
         padding: 75px 0;
-    }
-
-    .destacados-header h2 {
-        font-size: 2.7rem;
     }
 
     .destacados-grid {
@@ -710,24 +506,10 @@
         gap: 25px;
     }
 
-    .producto-imagen {
-        height: 230px;
-    }
-
-    /* BENEFICIOS */
-
     .beneficios-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 30px;
     }
-
-    /* CIENCIA */
-
-    .ciencia-banner img {
-        height: 350px;
-    }
-
-    /* PUNTOS DE VENTA */
 
     .puntos-venta {
         padding: 80px 0;
@@ -746,30 +528,6 @@
 
 @media (max-width: 992px) {
 
-    /* SLIDER */
-
-    .slider {
-        height: 380px;
-    }
-
-    .slider-dots {
-        left: 25px;
-        bottom: 25px;
-    }
-
-    .slider-controls {
-        right: 25px;
-        bottom: 15px;
-    }
-
-    .slider-controls button {
-        width: 42px;
-        height: 42px;
-        font-size: 17px;
-    }
-
-    /* OBJETIVOS */
-
     .objetivos {
         padding: 65px 0;
     }
@@ -779,19 +537,9 @@
         gap: 25px;
     }
 
-    .objetivos-title h2 {
-        font-size: 2.5rem;
-    }
-
     .objetivos-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 35px 20px;
-    }
-
-    .objetivo-circle {
-        width: 105px;
-        height: 105px;
-        margin-bottom: 18px;
     }
 
     .objetivo-card h3 {
@@ -802,14 +550,8 @@
         font-size: .85rem;
     }
 
-    /* PRODUCTOS DESTACADOS */
-
     .destacados {
         padding: 65px 0;
-    }
-
-    .destacados-header h2 {
-        font-size: 2.4rem;
     }
 
     .destacados-grid {
@@ -817,20 +559,9 @@
         gap: 25px;
     }
 
-    .producto-imagen {
-        height: 250px;
-    }
-
-    /* BENEFICIOS */
-
     .beneficios-grid {
         gap: 25px;
         padding: 30px 0;
-    }
-
-    .beneficio-icon img {
-        width: 35px;
-        height: 35px;
     }
 
     .beneficio-item h4 {
@@ -840,14 +571,6 @@
     .beneficio-item p {
         font-size: .85rem;
     }
-
-    /* CIENCIA */
-
-    .ciencia-banner img {
-        height: 300px;
-    }
-
-    /* PUNTOS DE VENTA */
 
     .puntos-venta {
         padding: 70px 0;
@@ -884,16 +607,9 @@
 
 @media (max-width: 768px) {
 
-    /* SLIDER */
-
-    .slider {
-        height: 330px;
-    }
-
     .slider-dots {
         left: 20px;
         bottom: 20px;
-        gap: 9px;
     }
 
     .dot {
@@ -913,8 +629,6 @@
         font-size: 15px;
     }
 
-    /* OBJETIVOS */
-
     .objetivos {
         padding: 55px 0;
     }
@@ -930,30 +644,10 @@
         font-size: 13px;
     }
 
-    .objetivos-title h2 {
-        font-size: 2.2rem;
-    }
-
     .objetivos-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 30px 12px;
     }
-
-    .objetivo-circle {
-        width: 90px;
-        height: 90px;
-        font-size: 32px;
-    }
-
-    .objetivo-card h3 {
-        font-size: .9rem;
-    }
-
-    .objetivo-card p {
-        font-size: .8rem;
-    }
-
-    /* PRODUCTOS */
 
     .destacados {
         padding: 55px 0;
@@ -966,30 +660,13 @@
         margin-bottom: 35px;
     }
 
-    .destacados-header h2 {
-        font-size: 2.2rem;
-    }
-
-    .destacados-subtitle {
-        font-size: 13px;
-    }
-
     .destacados-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
     }
 
     .producto-imagen {
-        height: 210px;
         border-radius: 18px;
-    }
-
-    .img-principal {
-        padding: 15px;
-    }
-
-    .img-hover {
-        padding: 5px;
     }
 
     .producto-categoria {
@@ -1004,20 +681,12 @@
         font-size: .85rem;
     }
 
-    /* BENEFICIOS */
-
     .beneficios-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 25px 15px;
     }
 
     .beneficio-item {
         gap: 10px;
-    }
-
-    .beneficio-icon img {
-        width: 30px;
-        height: 30px;
     }
 
     .beneficio-item h4 {
@@ -1028,14 +697,6 @@
         font-size: .75rem;
         line-height: 1.4;
     }
-
-    /* CIENCIA */
-
-    .ciencia-banner img {
-        height: 250px;
-    }
-
-    /* PUNTOS DE VENTA */
 
     .puntos-venta {
         padding: 55px 0;
@@ -1069,12 +730,6 @@
 
 @media (max-width: 600px) {
 
-    /* SLIDER */
-
-    .slider {
-        height: 260px;
-    }
-
     .slider-dots {
         left: 15px;
         bottom: 15px;
@@ -1091,26 +746,13 @@
         font-size: 14px;
     }
 
-    /* OBJETIVOS */
-
     .objetivos {
         padding: 45px 0;
-    }
-
-    .objetivos-title h2 {
-        font-size: 1.9rem;
     }
 
     .objetivos-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 30px 15px;
-    }
-
-    .objetivo-circle {
-        width: 85px;
-        height: 85px;
-        font-size: 30px;
-        margin-bottom: 15px;
     }
 
     .objetivo-card h3 {
@@ -1121,14 +763,8 @@
         font-size: .78rem;
     }
 
-    /* PRODUCTOS */
-
     .destacados {
         padding: 45px 0;
-    }
-
-    .destacados-header h2 {
-        font-size: 1.9rem;
     }
 
     .destacados-grid {
@@ -1137,12 +773,7 @@
     }
 
     .producto-imagen {
-        height: 170px;
         border-radius: 15px;
-    }
-
-    .img-principal {
-        padding: 10px;
     }
 
     .producto-categoria {
@@ -1160,8 +791,6 @@
         line-height: 1.4;
     }
 
-    /* BENEFICIOS */
-
     .beneficios-grid {
         grid-template-columns: 1fr;
         gap: 20px;
@@ -1172,11 +801,6 @@
         gap: 15px;
     }
 
-    .beneficio-icon img {
-        width: 35px;
-        height: 35px;
-    }
-
     .beneficio-item h4 {
         font-size: .9rem;
     }
@@ -1184,14 +808,6 @@
     .beneficio-item p {
         font-size: .8rem;
     }
-
-    /* CIENCIA */
-
-    .ciencia-banner img {
-        height: 190px;
-    }
-
-    /* PUNTOS DE VENTA */
 
     .puntos-venta {
         padding: 45px 0;
@@ -1234,14 +850,6 @@
 
 @media (max-width: 380px) {
 
-    /* SLIDER */
-
-    .slider {
-        height: 220px;
-    }
-
-    /* OBJETIVOS */
-
     .objetivos-title h2 {
         font-size: 1.7rem;
     }
@@ -1260,14 +868,8 @@
         font-size: .72rem;
     }
 
-    /* PRODUCTOS */
-
     .destacados-header h2 {
         font-size: 1.7rem;
-    }
-
-    .producto-imagen {
-        height: 145px;
     }
 
     .producto-info h3 {
@@ -1277,14 +879,6 @@
     .producto-info p {
         font-size: .73rem;
     }
-
-    /* CIENCIA */
-
-    .ciencia-banner img {
-        height: 160px;
-    }
-
-    /* PUNTOS DE VENTA */
 
     .puntos-venta h2 {
         font-size: 1.7rem;
@@ -1319,4 +913,7 @@
 .producto-info h3 {
     overflow-wrap: break-word;
 }
+
+
+
 

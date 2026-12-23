@@ -1,15 +1,33 @@
 /* =========================================
-   1. BANNER PRINCIPAL
+   CORRECCIÓN DEFINITIVA - BANNER DAILY
 ========================================= */
+
+.daily {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
 
 .daily-banner {
     position: relative;
-    width: 100%;
-    height: 500px;
+
+    /* OCUPAR TODO EL ANCHO DE LA PANTALLA */
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: 0 !important;
+
+    /* ALTURA RESPONSIVE */
+    height: auto !important;
+    aspect-ratio: 5000 / 1920;
+
+    padding: 0;
     overflow: hidden;
+    box-sizing: border-box;
 }
 
-/* IMAGEN DE FONDO */
+/* IMAGEN */
 
 .daily-banner > img {
     position: absolute;
@@ -17,13 +35,11 @@
 
     width: 100%;
     height: 100%;
-
-    object-fit: cover;
-    object-position: center;
+    max-width: none;
 
     display: block;
+    object-fit: fill;
 }
-
 /* CONTENIDO DEL BANNER */
 
 /* CONTENIDO DEL BANNER */
@@ -274,7 +290,7 @@
 }
 
 .daily-image img.imagen2 {
-    transform: translateY(5px);
+    transform: translateY(5px) scale(0.9);
 }
 
 .daily-image img.imagen3 {

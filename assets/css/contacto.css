@@ -1,14 +1,24 @@
+/* =====================================
+   BANNER CONTACTO - RESPONSIVE
+===================================== */
+
 .banner {
+    position: relative;
     width: 100%;
-    height: 500px;
+    height: auto;
+    aspect-ratio: auto;
     overflow: hidden;
+    margin: 0;
+    padding: 0;
 }
 
 .banner img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
     display: block;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    object-fit: initial;
+    object-position: center;
 }
 
 .contact-section {
@@ -200,9 +210,6 @@
 
 @media (min-width: 1400px) {
 
-    .banner {
-        height: 550px;
-    }
 
     .contact-section {
         padding: 40px 10%;
@@ -226,10 +233,6 @@
 
 @media (max-width: 1399px) {
 
-    .banner {
-        height: 450px;
-    }
-
     .contact-section {
         padding: 35px 5%;
     }
@@ -251,10 +254,6 @@
 ===================================== */
 
 @media (max-width: 1024px) {
-
-    .banner {
-        height: 380px;
-    }
 
     .contact-section {
         padding: 35px 4%;
@@ -303,9 +302,6 @@
 
 @media (max-width: 768px) {
 
-    .banner {
-        height: 320px;
-    }
 
     .contact-section {
         padding: 35px 25px;
@@ -397,10 +393,6 @@
 ===================================== */
 
 @media (max-width: 600px) {
-
-    .banner {
-        height: 260px;
-    }
 
     .contact-section {
         padding: 30px 18px;
@@ -521,10 +513,6 @@
 
 @media (max-width: 480px) {
 
-    .banner {
-        height: 220px;
-    }
-
     .contact-section {
         padding: 25px 15px;
     }
@@ -563,9 +551,6 @@
 
 @media (max-width: 360px) {
 
-    .banner {
-        height: 190px;
-    }
 
     .contact-title h2 {
         font-size: 21px;
