@@ -180,7 +180,7 @@
     align-items: flex-end;
     justify-content: space-between;
     gap: 25px;
-    margin: 85px 0 40px;
+    margin: 10px 0 40px;
 }
 
 /* SUBTÍTULO */
@@ -235,9 +235,9 @@
 
 .daily-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 30px;
-    padding-bottom: 100px;
+    padding-bottom: 10px;
 }
 
 /* TARJETA */
@@ -286,16 +286,21 @@
 /* POSICIÓN INDIVIDUAL DE CADA PRODUCTO */
 
 .daily-image img.imagen1 {
-    transform: translateY(10px);
+    transform: translateY(10px) scale(0.8);
 }
 
 .daily-image img.imagen2 {
-    transform: translateY(5px) scale(0.8);
+    transform: translateY(5px) ;
 }
 
 .daily-image img.imagen3 {
     transform: translateY(10px);
 }
+
+.daily-image img.imagen4 {
+    transform: translateY(10px);
+}
+
 
 /* NOMBRE */
 

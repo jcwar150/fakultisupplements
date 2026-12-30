@@ -392,24 +392,248 @@
 
 
 /* =====================================
-   BANNER CIENCIA
+   ESTADÍSTICAS FAKULTI
 ===================================== */
 
-.ciencia {
+.estadisticas-section {
+    position: relative;
     width: 100%;
-    padding: 0;
-}
+    min-height: 450px;
 
-.ciencia-banner {
-    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 5%;
+
+    background-image: url("../../img/fondo_estadisticas.jpeg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
     overflow: hidden;
+    box-sizing: border-box;
 }
 
-.ciencia-banner img {
+/* CAPA OSCURA */
+
+.estadisticas-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(32, 61, 48, 0.8);
+
+    z-index: 1;
+}
+
+/* CONTENEDOR */
+
+.estadisticas-container {
+    position: relative;
+    z-index: 2;
+
     width: 100%;
-    height: auto;
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+/* TÍTULO */
+
+.estadisticas-container h2 {
+    color: white;
+
+    font-size: 2.5rem;
+    font-weight: 400;
+
+    margin-bottom: 55px;
+}
+
+.estadisticas-container h2 strong {
+    font-weight: 800;
+}
+
+/* GRID */
+
+.estadisticas-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    width: 100%;
+}
+
+/* CADA ESTADÍSTICA */
+
+.estadistica-item {
+    padding: 10px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border-right: 1px solid rgba(255,255,255,0.3);
+}
+
+.estadistica-item:last-child {
+    border-right: none;
+}
+
+/* NÚMEROS */
+
+.estadistica-numero {
+    color: white;
+
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    margin-bottom: 12px;
+}
+
+/* DESCRIPCIÓN */
+
+.estadistica-item p {
+    color: rgba(255,255,255,0.9);
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    margin: 0;
+    max-width: 250px;
+}
+
+/* =====================================
+   SECCIÓN DE CERTIFICACIONES
+===================================== */
+
+.certificaciones-section {
+    width: 100%;
+    padding: 20px 0;
+    background: #F5F5F0;
+}
+
+.certificaciones-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.certificaciones-container h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 2.65rem;
+    font-weight: 800;
+    color: #171717;
+    margin-bottom: 20px;
+    line-height: 1.1;
+    text-align: left;
+     padding-left: 15px;
+}
+
+/* CONTENEDOR DE LAS 4 IMÁGENES */
+
+.certificaciones-imagenes {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+#certificacion-bpm {
+    width: 8%;
+}
+
+/* IMÁGENES */
+
+.certificaciones-imagenes img {
     display: block;
-    object-fit: fill;
+    width: calc(25% - 27px);
+    max-width: 280px;
+    height: 160px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+
+    .certificaciones-imagenes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .certificaciones-imagenes img {
+        width: 100%;
+        height: 120px;
+        max-width: none;
+    }
+
+    .certificaciones-container h2 {
+        font-size: 1.6rem;
+        margin-bottom: 30px;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .estadisticas-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        row-gap: 35px;
+    }
+
+    .estadistica-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .estadistica-container h2 {
+        font-size: 2rem;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .estadisticas-section {
+        padding: 65px 20px;
+    }
+
+    .estadisticas-container h2 {
+        font-size: 1.8rem;
+        margin-bottom: 35px;
+    }
+
+    .estadisticas-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .estadistica-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.3);
+
+        padding: 15px 10px 25px;
+    }
+
+    .estadistica-item:last-child {
+        border-bottom: none;
+    }
+
+    .estadistica-numero {
+        font-size: 2.5rem;
+    }
+
 }
 
 
@@ -419,7 +643,8 @@
 
 .puntos-venta {
     background: #F5F5F0;
-    padding: 100px 0;
+    padding: 20px 0;
+    margin-bottom: 5px;
 }
 
 .puntos-subtitle {
@@ -431,7 +656,7 @@
 }
 
 .puntos-venta h2 {
-    font-size: 3rem;
+    font-size: 2.25rem;
     font-weight: 700;
     color: #171717;
     margin-bottom: 20px;
@@ -446,20 +671,22 @@
 
 .puntos-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
 }
 
 .punto-card {
-    height: 160px;
+    height: 100px;
     background: white;
     border-radius: 24px;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 25px;
+    padding: 15px;
     transition: .3s;
     min-width: 0;
+    box-sizing: border-box;
 }
 
 .punto-card:hover {
@@ -469,7 +696,7 @@
 
 .punto-card img {
     max-width: 100%;
-    max-height: 180px;
+    max-height: 110px;
     width: auto;
     height: auto;
     object-fit: contain;
@@ -930,6 +1157,800 @@
     overflow-wrap: break-word;
 }
 
+/* =====================================
+   FAKULTI AGE CARE
+===================================== */
 
+.age-care-section {
+    width: 100%;
+    padding: 0px 5%;
+    background: #F5F5F0;
+    box-sizing: border-box;
+}
+
+.age-care-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* =====================================
+   TÍTULO Y SUBTÍTULO
+===================================== */
+
+.age-care-header {
+    text-align: left;
+    margin-left: 20px;
+    margin-bottom: 25px;
+}
+
+.age-care-header h2 {
+    color: #000000;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin: 0 0 15px;
+}
+
+.age-care-header p {
+    color: #444444;
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =====================================
+   GRID DE TARJETAS
+===================================== */
+
+.age-care-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    
+}
+
+/* =====================================
+   TARJETAS
+===================================== */
+
+.age-care-card {
+    position: relative;
+    min-height: 450px;
+    height: 450px;
+    border-radius: 25px;
+    overflow: hidden;
+    background: #203D30;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.age-care-card:hover {
+    transform: translateY(-7px);
+}
+
+/* IMÁGENES DE LAS TARJETAS */
+
+.age-care-card img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.age-care-card:hover img {
+    transform: scale(1.05);
+}
+
+/* =====================================
+   CONTENIDO SOBRE LA IMAGEN
+===================================== */
+
+.age-care-content {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+
+    padding: 25px;
+
+    background: rgba(22, 43, 34, 0.78);
+    backdrop-filter: blur(5px);
+
+    box-sizing: border-box;
+    z-index: 2;
+}
+
+/* TÍTULO DE TARJETA */
+
+.age-care-content h3 {
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+/* DESCRIPCIÓN */
+
+.age-care-content p {
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.55;
+    margin: 0 0 18px;
+}
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.age-care-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 43px;
+
+    padding: 10px 15px;
+
+    background: #FFFFFF;
+    color: #203D30;
+
+    border-radius: 10px;
+
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    text-decoration: none;
+    text-align: center;
+
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.age-care-button:hover {
+    background: #A8D500;
+    color: #203D30;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1050px) {
+
+    .age-care-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .age-care-card {
+        height: 460px;
+    }
+
+}
+
+/* =====================================
+   MÓVIL
+===================================== */
+
+@media (max-width: 600px) {
+
+    .age-care-section {
+        padding: 55px 20px;
+    }
+
+    .age-care-header h2 {
+        font-size: 1.9rem;
+    }
+
+    .age-care-header p {
+        font-size: 1rem;
+    }
+
+    .age-care-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .age-care-card {
+        height: 450px;
+        min-height: 450px;
+    }
+
+    .age-care-content {
+        padding: 22px;
+    }
+
+}
+
+/* =====================================
+   SECCIÓN DE UBICACIONES
+===================================== */
+
+/* =====================================
+   CADA UBICACIÓN
+===================================== */
+
+.ubicacion-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    overflow: hidden;
+
+    text-decoration: none;
+    color: #FFFFFF;
+    background: #203D30;
+
+    transition:
+        opacity 0.7s ease,
+        visibility 0.7s ease;
+}
+
+.ubicacion-slide.activo {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    z-index: 2;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.ubicaciones-header {
+    text-align: left;
+    margin-bottom: 20px;
+    padding: 20px 6%;
+}
+
+.ubicaciones-header h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #000000;
+    margin: 0 0 12px;
+}
+
+.ubicaciones-header p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin: 0;
+    max-width: 550px;
+}
+
+/* =====================================
+   SLIDER
+===================================== */
+
+.ubicaciones-slider {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.ubicaciones-slides {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* =====================================
+   CADA UBICACIÓN
+===================================== */
+
+.ubicacion-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.7s ease, visibility 0.7s ease;
+
+    overflow: hidden;
+    text-decoration: none;
+    color: #FFFFFF;
+    background: #203D30;
+}
+
+.ubicacion-slide.activo {
+    opacity: 1;
+    visibility: visible;
+    z-index: 2;
+}
+
+/* =====================================
+   IMAGEN
+===================================== */
+
+/* =====================================
+   IMAGEN DE UBICACIONES
+===================================== */
+
+.ubicacion-slide img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: fill;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+.ubicacion-slide:hover img {
+    transform: scale(1.03);
+}
+
+/* =====================================
+   DEGRADADO
+===================================== */
+
+.ubicacion-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.05) 70%
+    );
+
+    z-index: 1;
+}
+
+/* =====================================
+   INFORMACIÓN
+===================================== */
+
+.ubicacion-info {
+    position: absolute;
+    left: 55px;
+    bottom: 45px;
+
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.ubicacion-info h3 {
+    color: #FFFFFF;
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.ubicacion-info span {
+    color: #FFFFFF;
+    font-size: 1rem;
+}
+
+/* =====================================
+   BOTÓN VISUAL
+===================================== */
+
+.ubicacion-boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 22px;
+
+    border: 1px solid #FFFFFF;
+    border-radius: 8px;
+
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.ubicacion-slide:hover .ubicacion-boton {
+    background: #A8D500;
+    border-color: #A8D500;
+    color: #203D30;
+}
+
+/* =====================================
+   FLECHAS
+===================================== */
+
+.ubicacion-flecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(32, 61, 48, 0.85);
+    color: #FFFFFF;
+
+    font-size: 18px;
+
+    cursor: pointer;
+    z-index: 5;
+
+    transition: all 0.3s ease;
+}
+
+.ubicacion-flecha:hover {
+    background: #A8D500;
+    color: #203D30;
+}
+
+.ubicacion-anterior {
+    left: 25px;
+}
+
+.ubicacion-siguiente {
+    right: 25px;
+}
+
+/* =====================================
+   INDICADORES
+===================================== */
+
+.ubicaciones-indicadores {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.ubicaciones-indicadores .indicador {
+    width: 10px;
+    height: 10px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #C8D2CA;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.ubicaciones-indicadores .indicador.activo {
+    width: 25px;
+    border-radius: 10px;
+    background: #203D30;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .ubicaciones-section {
+        padding: 55px 0;
+    }
+
+    .ubicaciones-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .ubicaciones-slider {
+        height: 350px;
+    }
+
+    .ubicacion-info {
+        left: 25px;
+        bottom: 30px;
+    }
+
+    .ubicacion-info h3 {
+        font-size: 1.7rem;
+    }
+
+    .ubicacion-flecha {
+        width: 40px;
+        height: 40px;
+    }
+
+    .ubicacion-anterior {
+        left: 12px;
+    }
+
+    .ubicacion-siguiente {
+        right: 12px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .ubicaciones-slider {
+        height: 300px;
+    }
+
+    .ubicacion-info {
+        left: 20px;
+        bottom: 22px;
+    }
+
+    .ubicacion-info h3 {
+        font-size: 1.5rem;
+    }
+
+    .ubicacion-info span {
+        font-size: 0.85rem;
+    }
+
+}
+
+/* =====================================
+   CORRECCIÓN DEL SLIDER
+===================================== */
+
+.ubicaciones-slider,
+.ubicaciones-slides {
+    position: relative;
+    width: 100%;
+    height: 450px;
+}
+
+.ubicaciones-slider {
+    overflow: hidden;
+}
+
+.ubicaciones-slides {
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+
+    .ubicaciones-slider,
+    .ubicaciones-slides {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .ubicaciones-slider,
+    .ubicaciones-slides {
+        height: 300px;
+    }
+
+}
+
+/* =====================================
+   SECCIÓN INSTAGRAM
+===================================== */
+
+.instagram-section {
+    width: 100%;
+    padding: 5px 0;
+    background: #FFFFFF;
+}
+
+.instagram-container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ENCABEZADO */
+
+.instagram-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+    padding: 0 15px;
+}
+
+.instagram-header h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 2.65rem;
+    font-weight: 800;
+    color: #203D30;
+    margin: 0;
+}
+
+/* BOTÓN INSTAGRAM */
+
+/* =====================================
+   ENCABEZADO Y BOTÓN INSTAGRAM
+===================================== */
+
+.instagram-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    text-align: center;
+
+    gap: 20px;
+    margin: 0 auto 35px;
+    padding: 0;
+}
+
+.instagram-header h2 {
+    width: 100%;
+    text-align: left;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 2.65rem;
+    font-weight: 800;
+    color: #203D30;
+
+    margin: 0;
+    padding: 0;
+     transform: translateX(50px);
+}
+
+/* BOTÓN INSTAGRAM */
+
+.btn-instagram {
+    display: flex !important;
+
+    width: max-content !important;
+    max-width: max-content !important;
+
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+
+    gap: 10px;
+    padding: 13px 27px;
+    margin: 20px auto 0 !important;
+
+    background: #203D30;
+    color: #FFFFFF;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    text-decoration: none;
+    border: none;
+    border-radius: 50px;
+
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.btn-instagram i {
+    font-size: 19px;
+}
+
+.btn-instagram:hover {
+    background: #A8D500;
+    color: #203D30;
+    transform: translateY(-3px);
+}
+
+/* CELULARES */
+
+@media (max-width: 500px) {
+    .instagram-header h2 {
+        font-size: 1.9rem;
+    }
+
+    .btn-instagram {
+        font-size: 14px;
+        padding: 12px 22px;
+    }
+}
+
+/* PUBLICACIONES */
+
+.instagram-posts {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+.instagram-post {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+
+    background: #FFFFFF;
+    border-radius: 22px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.instagram-post:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* EMBED DE INSTAGRAM */
+
+.instagram-post blockquote.instagram-media {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+
+    margin: 0 auto !important;
+    border-radius: 22px !important;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    .instagram-posts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 500px) {
+
+    .instagram-section {
+        padding: 45px 0;
+    }
+
+    .instagram-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .instagram-header h2 {
+        font-size: 1.9rem;
+    }
+
+    .instagram-posts {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-instagram {
+        font-size: 14px;
+        padding: 20px 22px;
+    }
+
+}
 
 

@@ -19,8 +19,9 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/global.css">
-    <link rel="stylesheet" href="assets/css/producto.css">
     <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/producto.css">
+    
 
 </head>
 
@@ -65,15 +66,9 @@
                         </a>
                     </li>
 
-                    <li>
-                        <a href="index.html#ciencia">
-                            Ciencia
-                        </a>
-                    </li>
-
-                    <li>
+                     <li>
                         <a href="fakulty_daily.html">
-                            Fakulti Daily
+                        Fakulti Daily<sup class="marca-registrada">®</sup>
                         </a>
                     </li>
 
@@ -111,16 +106,15 @@
 
             <!-- BOTÓN WHATSAPP -->
 
-            <a
-                href="https://wa.me/593998712321"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-whatsapp"
-            >
-
-                WhatsApp
-
-            </a>
+           <a
+    href="https://wa.me/593998712321"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="btn-whatsapp"
+>
+    <i class="fa-brands fa-whatsapp"></i>
+    Comprar
+</a>
 
         </div>
 
@@ -176,21 +170,41 @@
 
             <!-- ENCABEZADO -->
 
-            <div class="producto-encabezado">
+<div class="producto-encabezado">
 
-                <span id="producto-categoria"></span>
+    <span id="producto-categoria"></span>
 
-                <h1 id="producto-nombre"></h1>
+    <h1 id="producto-nombre"></h1>
 
-                <p id="producto-ingredientes-principales"></p>
+    <p id="producto-ingredientes-principales"></p>
 
-                <div
-                    class="producto-precio"
-                    id="producto-precio"
-                ></div>
+    <!-- PRECIO Y BOTÓN DE WHATSAPP -->
 
-            </div>
+    <div class="precio-consulta-container">
 
+        <!-- PRECIO DEL PRODUCTO -->
+        <div
+            class="producto-precio"
+            id="producto-precio"
+        >
+            <!-- El precio se carga desde JavaScript -->
+        </div>
+
+        <!-- BOTÓN DE WHATSAPP -->
+        <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-consultar"
+            id="btn-whatsapp-precio"
+        >
+            <i class="fa-brands fa-whatsapp"></i>
+            Comprar
+        </a>
+
+    </div>
+
+</div>
 
             <!-- DESCRIPCIÓN -->
 

@@ -240,36 +240,34 @@ input{
    BOTON WHATSAPP
 ===================================== */
 
-.btn-whatsapp{
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 
-    display:flex;
+    flex-shrink: 0;
+    height: 46px;
+    padding: 0 28px;
 
-    align-items:center;
+    background: var(--primary-color);
+    color: white;
 
-    justify-content:center;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 700;
 
-    flex-shrink:0;
-
-    height:46px;
-
-    padding:0 24px;
-
-    background:var(--primary-color);
-
-    color:white;
-
-    border-radius:999px;
-
-    font-size:14px;
-
-    font-weight:700;
-
-    transition:.3s;
+    text-decoration: none;
+    transition: .3s;
 }
 
-.btn-whatsapp:hover{
+.btn-whatsapp i {
+    font-size: 21px;
+    line-height: 1;
+}
 
-    background:var(--primary-dark);
+.btn-whatsapp:hover {
+    background: var(--primary-dark);
 }
 
 /* =====================================
@@ -354,9 +352,9 @@ section{
 
 .social-links a {
 
-    width: 45px;
+    width: 60px;
 
-    height: 45px;
+    height: 60px;
 
     border: 1px solid rgba(255,255,255,.2);
 
@@ -382,13 +380,17 @@ section{
 
     margin-bottom: 15px;
 
-    font-size: 1.1rem;
+    font-size: 1.25rem;
 }
 
 .footer-column a,
 .footer-column p {
 
     color: rgba(255,255,255,.8);
+}
+
+.social-links a i {
+    font-size: 28px;
 }
 
 /* =====================================
@@ -922,3 +924,13 @@ section{
 
 }
 
+.marca-registrada {
+    display: inline-block;
+    position: relative;
+    top: -0.2em;
+    font-size: 20px;
+    line-height: 1;
+    margin-left: 0px;
+    font-weight: 500;
+    vertical-align: baseline;
+}

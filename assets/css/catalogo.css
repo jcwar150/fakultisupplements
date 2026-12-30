@@ -1,56 +1,29 @@
 /* =====================================
-   PRESENTACIÓN CATÁLOGO
+   BANNERS DINÁMICOS
 ===================================== */
 
-.catalogo-hero {
-
-    background: #C9DDB2;
-
-    padding: 80px 0;
-
+.catalogo-banner-section {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
 }
 
-.catalogo-subtitulo {
+.catalogo-banners {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
 
+.catalogo-banner {
+    display: none;
+    width: 100%;
+    height: auto;
+}
+
+.catalogo-banner.activo {
     display: block;
-
-    color: #203D30;
-
-    font-size: 14px;
-
-    font-weight: 700;
-
-    letter-spacing: 2px;
-
-    margin-bottom: 15px;
-
 }
-
-.catalogo-hero h1 {
-
-    color: #203D30;
-
-    font-size: 3.5rem;
-
-    font-weight: 800;
-
-    margin-bottom: 20px;
-
-}
-
-.catalogo-hero p {
-
-    color: #777777;
-
-    font-size: 1.1rem;
-
-    max-width: 650px;
-
-    line-height: 1.7;
-
-}
-
-
 /* =====================================
    CATÁLOGO GENERAL
 ===================================== */
@@ -734,39 +707,35 @@
 
 
 /* =====================================
-   BOTÓN MÁS INFORMACIÓN
+   BOTÓN COMPRAR POR WHATSAPP
 ===================================== */
 
 .catalogo-boton {
-
-    display: flex;
-
+    display: inline-flex;
     align-items: center;
-
     justify-content: center;
+    gap: 7px;
 
     margin-top: 20px;
-
     padding: 13px 20px;
 
     background: #203D30;
-
     color: #FFFFFF;
 
     border-radius: 999px;
-
-    font-size: 14px;
-
+    font-size: 16px;
     font-weight: 700;
 
+    text-decoration: none;
     transition: .3s;
+}
 
+.catalogo-boton i {
+    font-size: 17px;
 }
 
 .catalogo-card:hover .catalogo-boton {
-
     background: #162B22;
-
 }
 
 

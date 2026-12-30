@@ -88,7 +88,7 @@ function configurarCategorias() {
 
         boton.addEventListener("click", function () {
 
-            objetivoActual = this.dataset.objetivo;
+            objetivoActual = this.dataset.objetivo.toLowerCase();
 
             const url = new URL(window.location.href);
 
@@ -100,6 +100,10 @@ function configurarCategorias() {
 
             window.history.replaceState({}, "", url);
 
+            // CAMBIAR BANNER INMEDIATAMENTE
+            cambiarBannerCategoria(objetivoActual);
+
+            // ACTUALIZAR PRODUCTOS
             mostrarProductos();
 
         });
@@ -107,6 +111,10 @@ function configurarCategorias() {
     });
 
     actualizarBotones();
+
+    // MOSTRAR EL BANNER CORRESPONDIENTE AL CARGAR
+    cambiarBannerCategoria(objetivoActual);
+
 }
 
 
@@ -322,13 +330,23 @@ function crearTarjeta(producto) {
     }
 
 
-    // BOTÓN MÁS INFORMACIÓN
+// BOTÓN COMPRAR POR WHATSAPP
 
-    const boton = document.createElement("span");
+const boton = document.createElement("a");
 
-    boton.className = "catalogo-boton";
+boton.className = "catalogo-boton";
 
-    boton.textContent = "Más información";
+const mensaje = `Buenas tardes, estoy interesado/a en este producto: ${producto.nombre}`;
+
+boton.href = `https://wa.me/593998712321?text=${encodeURIComponent(mensaje)}`;
+
+boton.target = "_blank";
+boton.rel = "noopener noreferrer";
+
+boton.innerHTML = `
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Comprar</span>
+`;
 
 
     // ENSAMBLAR TARJETA
@@ -350,3 +368,37 @@ function crearTarjeta(producto) {
     return tarjeta;
 
 }
+
+/* =====================================
+   BANNER DINÁMICO POR CATEGORÍA
+===================================== */
+
+function cambiarBannerCategoria(objetivo) {
+
+    const banners = {
+        todos: "banner-todos",
+        performance: "banner-performance",
+        relax: "banner-relax",
+        digestive: "banner-digestive",
+        beauty: "banner-beauty",
+        longevity: "banner-longevity",
+        immunity: "banner-immunity",
+        pets: "banner-pets"
+    };
+
+    // Ocultar todos los banners
+    document.querySelectorAll(".catalogo-banner").forEach(banner => {
+        banner.classList.remove("activo");
+    });
+
+    // Seleccionar el banner
+    const idBanner = banners[objetivo] || banners.todos;
+
+    const seleccionado = document.getElementById(idBanner);
+
+    if (seleccionado) {
+        seleccionado.classList.add("activo");
+    }
+
+}
+

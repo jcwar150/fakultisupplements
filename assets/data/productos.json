@@ -41,8 +41,8 @@
 
     "detalles": {
         "presentacion": "Frasco",
-        "contenido": "48 gomitas",
-        "categoria": "Relax"
+        "contenido": "48 gomitas de melatonina",
+        "Consumo": "Una gomita diaria"
     }
    },
    {
@@ -87,9 +87,9 @@
     "usoSugerido": "Mezclar 2 scoops en 200 ml de agua, al levantarse, durante o despues del ejercicio.",
 
     "detalles": {
-        "presentacion": "Frasco",
-        "contenido": "45 porciones",
-        "categoria": "Performance"
+        "presentacion": "Bote",
+        "contenido": "45 porciones de Carne  ",
+        "Consumo": "2 scoops al dia."
     }
  },
  {
@@ -135,8 +135,8 @@
 
     "detalles": {
         "presentacion": "Frasco",
-        "contenido": "48 gomitas",
-        "categoria": "Beauty Anti-Age"
+        "contenido": "48 gomitas de biotina",
+        "Consumo": "2 gomitas diarias"
     }
  },
 
@@ -181,8 +181,8 @@
 
     "detalles": {
         "presentacion": "Caja",
-        "contenido": "160 g",
-        "categoria": "Performance"
+        "contenido": "16 sachets de electrolytes",
+        "Consumo": "1 sachet diario"
     }
  },
  
@@ -230,24 +230,24 @@
 
     "detalles": {
         "presentacion": "Doypack",
-        "contenido": "120 g",
-        "categoria": "Relax"
+        "contenido": "120 g caldo de hueso",
+        "Consumo": "2 scoops al dia."
     }
  },
 
   {
     "id": 6,
-    "nombre": "Relax Colágeno Hidrolizado",
+    "nombre": "Colágeno Hidrolizado",
     "categoria": "Longevity",
     "objetivo": "longevity",
     "descripcion": "Fórmula triple acción con péptidos de colágeno, vitamina C y cáñamo que ayuda al bienestar articular y muscular.",
     "precio": 52.36,
 
-    "imagenPrincipal": "img/RELAX y Colágeno Hidrolizado.png",
+    "imagenPrincipal": "img/colageno.png",
     "imagenHover": "img/beneficios/Colageno beneficios.jpeg",
 
     "imagenes": [
-        "img/RELAX y Colágeno Hidrolizado.png",
+        "img/colageno.png",
         "img/tabla_nutricion/colageno.png",
         "img/beneficios/Colageno beneficios.jpeg"
 
@@ -265,7 +265,7 @@
 
     "informacionNutricional": [
         {
-            "nombre": "Relax Colágeno Hidrolizado",
+            "nombre": "Colágeno Hidrolizado",
             "cantidad": "300 g"
         },
         {
@@ -278,8 +278,8 @@
 
     "detalles": {
         "presentacion": "Caja",
-        "contenido": "300 g",
-        "categoria": "Longevity"
+        "contenido": "30 sachets de colágeno",
+        "Consumo": "1 sachet diario"
     }
  },
 
@@ -326,8 +326,8 @@
 
     "detalles": {
         "presentacion": "Doypack",
-        "contenido": "200 g",
-        "categoria": "Relax"
+        "contenido": "200 g de fibra prebiótica",
+        "Consumo": "1 scoop al día"
     }
  },
 
@@ -374,8 +374,8 @@
 
     "detalles": {
         "presentacion": "Caja",
-        "contenido": "210 g",
-        "categoria": "Beauty Anti-Age"
+        "contenido": "21 sachets de aguaje",
+        "Consumo": "1 sachet diario"
     }
  },
 
@@ -421,9 +421,9 @@
     "usoSugerido": "Disolver 2 cucharadas dosificadoras (38 gramos) Fakulti® en 200ml de agua, leche descremada, jugo de frutas o tu bebida favorita al levantarse, durante o después del ejercicio.",
 
     "detalles": {
-        "presentacion": "Frasco",
-        "contenido": "1362 g",
-        "categoria": "Performance"
+        "presentacion": "Bote",
+        "contenido": "1362 g de arveja y quinoa",
+        "Consumo": "2 scoops al dia."
     }
  },
 
@@ -470,9 +470,153 @@
     "usoSugerido": "Mezclar 2 cucharas dosificadoras (37,8 g) Fakulti® Isolate Whey Protein en un vaso pequeño (200ml) de agua, leche descremada, jugo de frutas o tu bebida favorita al levantarse, durante o después del ejercicio.",
 
     "detalles": {
-        "presentacion": "Frasco",
-        "contenido": "1362 g",
-        "categoria": "Performance"
+        "presentacion": "Bote",
+        "contenido": "1362 g de péptidos procesados",
+        "Consumo": "2 scoops al día."
+    }
+ },
+
+ {
+    "id": 11,
+    "nombre": "Isolate Protein Vainilla",
+    "categoria": "Performance",
+    "objetivo": "performance",
+    "descripcion": "Proteína aislada de soya y colágeno hidrolizado diseñada para apoyar el desarrollo muscular, la recuperación y el bienestar integral, aportando 24 g de proteína por porción",
+    "precio": 19.08,
+
+    "imagenPrincipal": "img/isolate vainilla.png",
+
+    "imagenHover": "img/beneficios/isolate vainilla beneficios.jpeg",
+
+    "imagenes": [
+        "img/isolate vainilla.png",
+        "img/tabla_nutricion/tabla isolate vainilla.png",
+        "img/beneficios/isolate vainilla beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Isolate Protein es una innovadora fórmula 2 en 1 que combina proteína aislada de soya y colágeno hidrolizado",
+
+    "beneficios": [
+        "Favorece el desarrollo muscular y la recuperación.",
+        "Apoya la recomposición corporal (más músculo, menos grasa)",
+        "Fortalece articulaciones y movilidad.",
+        "Mejora piel, cabello y uñas.",
+        "Aporta energía sin pesadez y es de fácil digestión. "
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Isolate Protein Vainilla",
+            "cantidad": "324 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "12 sachets"
+        }
+    ],
+
+    "usoSugerido": "Disolver diariamente 1 sachet (27 gramos) en 240 ml de agua, leche descremada, jugo de frutas o tu bebida favorita.",
+
+    "detalles": {
+        "presentacion": "Caja",
+        "contenido": "12 sachets de soya y colágeno",
+        "Consumo": "1 sachet diario"
+    }
+ },
+
+  {
+    "id": 12,
+    "nombre": "Isolate Protein Chocolate",
+    "categoria": "Performance",
+    "objetivo": "performance",
+    "descripcion": "Proteína aislada de soya y colágeno hidrolizado diseñada para apoyar el desarrollo muscular, la recuperación y el bienestar integral, aportando 24 g de proteína por porción",
+    "precio": 19.08,
+
+    "imagenPrincipal": "img/isolate chocolate.png",
+
+    "imagenHover": "img/beneficios/isolate chocolate beneficios.jpeg",
+
+    "imagenes": [
+        "img/isolate chocolate.png",
+        "img/tabla_nutricion/tabla isolate chocolate.png",
+        "img/beneficios/isolate chocolate beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Isolate Protein es una innovadora fórmula 2 en 1 que combina proteína aislada de soya y colágeno hidrolizado",
+
+    "beneficios": [
+        "Favorece el desarrollo muscular y la recuperación.",
+        "Apoya la recomposición corporal (más músculo, menos grasa)",
+        "Fortalece articulaciones y movilidad.",
+        "Mejora piel, cabello y uñas.",
+        "Aporta energía sin pesadez y es de fácil digestión. "
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Isolate Protein Chocolate",
+            "cantidad": "324 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "12 sachets"
+        }
+    ],
+
+    "usoSugerido": "Disolver diariamente 1 sachet (27 gramos) en 240 ml de agua, leche descremada, jugo de frutas o tu bebida favorita.",
+
+    "detalles": {
+        "presentacion": "Caja",
+        "contenido": "12 sachets de soya y colágeno",
+        "Consumo": "1 sachet diario"
+    }
+ },
+
+ {
+    "id": 13,
+    "nombre": "Isolate Protein Frutos Rojos",
+    "categoria": "Performance",
+    "objetivo": "performance",
+    "descripcion": "Proteína aislada de soya y colágeno hidrolizado diseñada para apoyar el desarrollo muscular, la recuperación y el bienestar integral, aportando 24 g de proteína por porción",
+    "precio": 19.08,
+
+    "imagenPrincipal": "img/isolate frutos rojos.png",
+
+    "imagenHover": "img/beneficios/isolate frutos rojos beneficios.jpeg",
+
+    "imagenes": [
+        "img/isolate frutos rojos.png",
+        "img/tabla_nutricion/tabla isolate frutos rojos.png",
+        "img/beneficios/isolate frutos rojos beneficios.jpeg"
+    ],
+
+    "ingredientesPrincipales": "Isolate Protein es una innovadora fórmula 2 en 1 que combina proteína aislada de soya y colágeno hidrolizado",
+
+    "beneficios": [
+        "Favorece el desarrollo muscular y la recuperación.",
+        "Apoya la recomposición corporal (más músculo, menos grasa)",
+        "Fortalece articulaciones y movilidad.",
+        "Mejora piel, cabello y uñas.",
+        "Aporta energía sin pesadez y es de fácil digestión. "
+    ],
+
+    "informacionNutricional": [
+        {
+            "nombre": "Isolate Protein Frutos Rojos",
+            "cantidad": "324 g"
+        },
+        {
+            "nombre": "Porción",
+            "cantidad": "12 sachets"
+        }
+    ],
+
+    "usoSugerido": "Disolver diariamente 1 sachet (27 gramos) en 240 ml de agua, leche descremada, jugo de frutas o tu bebida favorita.",
+
+    "detalles": {
+        "presentacion": "Caja",
+        "contenido": "12 sachets de soya y colágeno",
+        "Consumo": "1 sachet diario"
     }
  }
 ]

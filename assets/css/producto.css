@@ -46,34 +46,26 @@ body {
 
 /* IMAGEN PRINCIPAL */
 
-/* IMAGEN PRINCIPAL - CONTROL DE TAMAÑO */
-
 .producto-imagen-principal {
     flex: 1;
     height: 80%;
     min-width: 0;
     min-height: 0;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     overflow: hidden;
     transform: translateY(-50px);
 }
 
 .producto-imagen-principal img {
     display: block;
-
     width: 100%;
     height: 100%;
-
     max-width: 100%;
     max-height: 100%;
-
     object-fit: contain;
     object-position: center;
-
     transition: .3s;
 }
 
@@ -296,7 +288,7 @@ body {
 
 .producto-acciones {
     display: flex;
-    justify-content: flex-end;
+    justify-content: flex-start;
     align-items: center;
     gap: 20px;
     width: 100%;
@@ -319,7 +311,7 @@ body {
     font-size: 15px;
     font-weight: 600;
     transition: .3s;
-    margin-left: auto;
+    margin-left: 0;
 }
 
 .btn-consultar i {
@@ -449,7 +441,6 @@ body {
    RESPONSIVE - PÁGINA DE PRODUCTO
 ===================================== */
 
-
 /* =====================================
    PANTALLAS GRANDES
 ===================================== */
@@ -484,14 +475,11 @@ body {
 
 }
 
-
 /* =====================================
    LAPTOPS
 ===================================== */
 
 @media (max-width: 1200px) {
-
-    /* GALERÍA */
 
     .producto-galeria {
         padding: 30px;
@@ -507,8 +495,6 @@ body {
         height: 65px;
     }
 
-    /* INFORMACIÓN */
-
     .producto-informacion {
         padding: 60px 40px;
     }
@@ -521,14 +507,11 @@ body {
         font-size: 1.8rem;
     }
 
-    /* RELACIONADOS */
-
     .productos-relacionados {
         padding: 70px 0;
     }
 
 }
-
 
 /* =====================================
    TABLETS
@@ -536,14 +519,10 @@ body {
 
 @media (max-width: 992px) {
 
-    /* DISTRIBUCIÓN */
-
     .producto-layout {
         grid-template-columns: 1fr 1fr;
         min-height: 100vh;
     }
-
-    /* GALERÍA */
 
     .producto-galeria {
         padding: 25px 18px;
@@ -569,8 +548,6 @@ body {
         height: 55px;
         padding: 5px;
     }
-
-    /* INFORMACIÓN */
 
     .producto-informacion {
         padding: 45px 30px;
@@ -605,25 +582,20 @@ body {
         font-size: 1.7rem;
     }
 
-    /* DETALLES */
-
     #producto-detalles {
         grid-template-columns: 1fr;
     }
 
-    /* BOTONES */
-
     .producto-acciones {
         gap: 12px;
         flex-wrap: wrap;
+        justify-content: flex-start;
     }
 
     .btn-consultar {
         padding: 13px 18px;
         font-size: 13px;
     }
-
-    /* RELACIONADOS */
 
     .productos-relacionados {
         padding: 60px 0;
@@ -636,22 +608,17 @@ body {
 
 }
 
-
 /* =====================================
    TABLETS PEQUEÑAS
 ===================================== */
 
 @media (max-width: 768px) {
 
-    /* DISTRIBUCIÓN PRINCIPAL */
-
     .producto-layout {
         display: flex;
         flex-direction: column;
         min-height: auto;
     }
-
-    /* GALERÍA */
 
     .producto-galeria {
         position: relative;
@@ -676,8 +643,6 @@ body {
         max-height: 100%;
     }
 
-    /* MINIATURAS HORIZONTALES */
-
     .producto-miniaturas {
         width: 100%;
         flex-direction: row;
@@ -694,8 +659,6 @@ body {
         height: 65px;
         flex-shrink: 0;
     }
-
-    /* INFORMACIÓN */
 
     .producto-informacion {
         width: 100%;
@@ -725,23 +688,17 @@ body {
         font-size: .95rem;
     }
 
-    /* PRECIO */
-
     .producto-precio {
         font-size: 1.8rem;
     }
-
-    /* DETALLES */
 
     #producto-detalles {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    /* BOTONES */
-
     .producto-acciones {
         flex-wrap: wrap;
-        justify-content: space-between;
+        justify-content: flex-start;
         gap: 15px;
     }
 
@@ -752,8 +709,6 @@ body {
     .btn-consultar {
         margin-left: 0;
     }
-
-    /* PRODUCTOS RELACIONADOS */
 
     .productos-relacionados {
         padding: 55px 20px;
@@ -797,14 +752,11 @@ body {
 
 }
 
-
 /* =====================================
    MÓVILES
 ===================================== */
 
 @media (max-width: 600px) {
-
-    /* GALERÍA */
 
     .producto-galeria {
         min-height: 380px;
@@ -820,8 +772,6 @@ body {
         width: 58px;
         height: 58px;
     }
-
-    /* INFORMACIÓN */
 
     .producto-informacion {
         padding: 35px 22px;
@@ -861,14 +811,10 @@ body {
         line-height: 1.7;
     }
 
-    /* PRECIO */
-
     .producto-precio {
         font-size: 1.7rem;
         margin-top: 20px;
     }
-
-    /* DETALLES */
 
     #producto-detalles {
         grid-template-columns: 1fr;
@@ -879,11 +825,11 @@ body {
         padding: 15px;
     }
 
-    /* BOTONES */
-
     .producto-acciones {
-        flex-direction: column;
-        align-items: stretch;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        flex-wrap: wrap;
         gap: 15px;
     }
 
@@ -893,15 +839,13 @@ body {
         margin: 0;
     }
 
-    .btn-consultar {
-        width: 100%;
+    .producto-acciones #btn-consultar-whatsapp {
+        width: auto;
         padding: 14px 15px;
         font-size: 14px;
         box-sizing: border-box;
         margin: 0;
     }
-
-    /* RELACIONADOS */
 
     .productos-relacionados {
         padding: 45px 15px;
@@ -936,14 +880,11 @@ body {
 
 }
 
-
 /* =====================================
    MÓVILES PEQUEÑOS
 ===================================== */
 
 @media (max-width: 380px) {
-
-    /* GALERÍA */
 
     .producto-galeria {
         min-height: 340px;
@@ -958,8 +899,6 @@ body {
         width: 52px;
         height: 52px;
     }
-
-    /* INFORMACIÓN */
 
     .producto-informacion {
         padding: 30px 16px;
@@ -977,8 +916,6 @@ body {
         font-size: 1.15rem;
     }
 
-    /* RELACIONADOS */
-
     .relacionados-encabezado h2 {
         font-size: 21px;
     }
@@ -988,7 +925,6 @@ body {
     }
 
 }
-
 
 /* =====================================
    PROTECCIÓN CONTRA DESBORDAMIENTOS
@@ -1020,4 +956,168 @@ body {
 
 #producto-nutricion table {
     min-width: 280px;
+}
+
+/* =====================================
+   PRECIO DEL PRODUCTO
+===================================== */
+
+.precio-etiqueta {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #777;
+    margin-bottom: 4px;
+    line-height: 1.2;
+}
+
+.precio-valor {
+    display: block;
+    font-size: 26px;
+    font-weight: 800;
+    color: #193E30;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* =====================================
+   PRECIO Y BOTÓN EN LA MISMA FILA
+===================================== */
+
+.precio-consulta-container {
+    display: grid !important;
+    grid-template-columns: max-content max-content !important;
+    justify-content: start !important;
+    align-items: center !important;
+    column-gap: 25px !important;
+    row-gap: 0 !important;
+    width: 100% !important;
+    margin: 25px 0 30px !important;
+}
+
+/* PRECIO */
+.precio-consulta-container .producto-precio {
+    display: flex !important;
+    flex-direction: column !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* BOTÓN */
+.precio-consulta-container #btn-whatsapp-precio {
+    display: inline-flex !important;
+    width: auto !important;
+    margin: 0 !important;
+    align-self: center !important;
+    justify-self: start !important;
+    white-space: nowrap !important;
+}
+
+/* MÓVILES */
+@media (max-width: 600px) {
+    .precio-consulta-container {
+        column-gap: 12px !important;
+    }
+
+    .precio-consulta-container #btn-whatsapp-precio {
+        padding: 12px 15px !important;
+        font-size: 13px !important;
+    }
+}
+
+/* =====================================
+   SEGUNDO WHATSAPP
+   ALINEADO A LA IZQUIERDA
+===================================== */
+
+.producto-acciones {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100%;
+    gap: 20px;
+}
+
+.producto-acciones #btn-consultar-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: auto;
+    margin: 0;
+
+     padding: 18px 40px;
+    font-size: 18px;
+    gap: 12px;
+}
+
+/* =====================================
+   RESPONSIVE - PRECIO Y WHATSAPP
+===================================== */
+
+@media (max-width: 768px) {
+
+    .precio-consulta-container {
+        justify-content: center;
+        gap: 22px;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE - MÓVILES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .precio-consulta-container {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .precio-consulta-container .precio-valor {
+        font-size: 23px;
+    }
+
+    .precio-consulta-container #btn-whatsapp-precio {
+        padding: 12px 15px;
+        font-size: 13px;
+    }
+
+    .producto-acciones {
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: row;
+    }
+
+    .producto-acciones #btn-consultar-whatsapp {
+        width: auto;
+        padding: 14px 15px;
+        margin: 0;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE - MÓVILES PEQUEÑOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .precio-consulta-container {
+        gap: 12px;
+    }
+
+    .precio-consulta-container .precio-valor {
+        font-size: 21px;
+    }
+
+    .precio-consulta-container #btn-whatsapp-precio {
+        padding: 11px 12px;
+        font-size: 12px;
+    }
+
 }

@@ -92,36 +92,41 @@ document.addEventListener("DOMContentLoaded", () => {
             producto.ingredientesPrincipales || "";
 
 
-        // =====================================
-        // PRECIO DEL PRODUCTO
-        // =====================================
+       // =====================================
+// PRECIO DEL PRODUCTO
+// =====================================
 
-        const precioElemento = document.getElementById("producto-precio");
+const precioElemento = document.getElementById("producto-precio");
 
-        if (precioElemento) {
+if (precioElemento) {
 
-            const precio = Number(producto.precio);
+    const precio = Number(producto.precio);
 
-            if (
-                producto.precio !== null &&
-                producto.precio !== undefined &&
-                producto.precio !== "" &&
-                Number.isFinite(precio)
-            ) {
+    if (
+        producto.precio !== null &&
+        producto.precio !== undefined &&
+        producto.precio !== "" &&
+        Number.isFinite(precio)
+    ) {
 
-                precioElemento.textContent = precio.toLocaleString("es-EC", {
-                    style: "currency",
-                    currency: "USD"
-                });
+        precioElemento.innerHTML = `
+            <span class="precio-etiqueta">P.V.P</span>
+            <span class="precio-valor">$${precio.toFixed(2)}</span>
+        `;
 
-            } else {
+    } else {
 
-                precioElemento.textContent = "Precio no disponible";
+        precioElemento.textContent = "Precio no disponible";
 
-            }
+    }
 
-        }
+}
 
+// =====================================
+// CONFIGURAR BOTÓN DE WHATSAPP
+// =====================================
+
+configurarWhatsApp(producto);
 
         // =====================================
         // DESCRIPCIÓN
@@ -336,29 +341,33 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     // =====================================
-    // CONFIGURAR BOTÓN DE WHATSAPP
-    // =====================================
+// CONFIGURAR BOTONES DE WHATSAPP
+// =====================================
 
-    function configurarWhatsApp(producto) {
+function configurarWhatsApp(producto) {
 
-        const boton = document.getElementById("btn-consultar-whatsapp");
+    const botones = [
+        document.getElementById("btn-whatsapp-precio"),
+        document.getElementById("btn-consultar-whatsapp")
+    ];
 
-        if (!boton) {
-            console.warn("No se encontró el botón de WhatsApp.");
-            return;
+    const mensaje =
+        `¡Hola! Me interesa conocer más información sobre el producto ${producto.nombre}. ¿Podrían ayudarme?`;
+
+    const enlace =
+        `https://wa.me/593998712321?text=${encodeURIComponent(mensaje)}`;
+
+    botones.forEach(boton => {
+
+        if (boton) {
+            boton.href = enlace;
+            boton.target = "_blank";
+            boton.rel = "noopener noreferrer";
         }
 
-        const mensaje =
-            `¡Hola! Me interesa conocer más información sobre el producto ${producto.nombre}. ¿Podrían ayudarme?`;
+    });
 
-        boton.href =
-            `https://wa.me/593998712321?text=${encodeURIComponent(mensaje)}`;
-
-        boton.target = "_blank";
-        boton.rel = "noopener noreferrer";
-
-    }
-
+}
 
     // =====================================
     // CARGAR PRODUCTOS RELACIONADOS
