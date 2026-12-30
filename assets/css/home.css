@@ -547,7 +547,7 @@
 }
 
 #certificacion-bpm {
-    width: 8%;
+    width: 14%;
 }
 
 /* IMÁGENES */
@@ -1783,7 +1783,7 @@
     font-family: 'Manrope', sans-serif;
     font-size: 2.65rem;
     font-weight: 800;
-    color: #203D30;
+    color: #000000;
     margin: 0;
 }
 
@@ -1814,7 +1814,7 @@
     font-family: 'Manrope', sans-serif;
     font-size: 2.65rem;
     font-weight: 800;
-    color: #203D30;
+    color: #000000;
 
     margin: 0;
     padding: 0;
@@ -1951,6 +1951,24 @@
         padding: 20px 22px;
     }
 
+}
+
+/* =====================================
+   RECORTAR PUBLICACIONES INSTAGRAM
+===================================== */
+
+.instagram-post {
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    border-radius: 22px;
+    position: relative;
+}
+
+.instagram-post blockquote.instagram-media {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
 }
 
 
